@@ -1,0 +1,20 @@
+{
+  "venue_doi_only": {
+    "distinct_pair_patterns": 1,
+    "group_count_patterns": [
+      23
+    ],
+    "pattern_frequencies": [
+      1000
+    ]
+  },
+  "both_dois": {
+    "distinct_pair_patterns": 1,
+    "group_count_patterns": [
+      0
+    ],
+    "pattern_frequencies": [
+      1000
+    ]
+  }
+}

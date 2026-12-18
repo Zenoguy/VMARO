@@ -1,0 +1,95 @@
+{
+  "config_sha256": "25dd3246f6daee235a861d8829b006de98a506aab1c084c9dff4cf93c493cdd2",
+  "fixed_comparisons_sha256": "e90bec5d1b69bfd14383e0c57c350a943f17a0abf35267a77a1324e16d41bd53",
+  "runner_sha256": "1f895fa69e64b6d703287c2ee5381336d69f84ae56e8980fded7d7d9b96ec623",
+  "dataset_and_split": {
+    "dataset_sha256": {
+      "cora.csv": "587c8ce5a1d4c2b4c6db1185f5eed7cda89ce0750edf217f2345c9ac6fb056a1",
+      "cora_gt.csv": "a51bfcd6c2a7cc829177bc38e466516e195def5996c50b81b83b3e0080bbc453",
+      "cora-split.csv": "ed6ee497ee5bf7007493c6b10cd88b4daf320be0bf344d00dea3ed3e53e63fb1"
+    },
+    "development": {
+      "records": 783,
+      "works": 56,
+      "positive_pairs": 11572,
+      "sha256": "a506739f6f88650987a23bb1975d7ec910a0b55961a436ff8dcb885560759cf5"
+    },
+    "held_out": {
+      "records": 512,
+      "works": 56,
+      "positive_pairs": 5612,
+      "sha256": "d264d27a008a3cad60f84cd2348cd8fbcbd250e143a91849c58bf6d431e15eb5"
+    },
+    "work_overlap": 0,
+    "record_overlap": 0,
+    "seed": 42,
+    "partition_hash_serialization": "sorted ASCII record IDs, one per line, including trailing newline"
+  },
+  "conditions": [
+    {
+      "id": "character_tfidf_published",
+      "method": "character_tfidf",
+      "threshold": 0.8,
+      "origin": "published cutoff"
+    },
+    {
+      "id": "character_tfidf_v1",
+      "method": "character_tfidf",
+      "threshold": 0.5,
+      "origin": "v1 selected"
+    },
+    {
+      "id": "character_tfidf_v1_1",
+      "method": "character_tfidf",
+      "threshold": 0.475,
+      "origin": "v1.1 selected"
+    },
+    {
+      "id": "token_jaccard_published",
+      "method": "token_jaccard",
+      "threshold": 0.8,
+      "origin": "published cutoff"
+    },
+    {
+      "id": "token_jaccard_v1",
+      "method": "token_jaccard",
+      "threshold": 0.5,
+      "origin": "v1 selected"
+    },
+    {
+      "id": "token_jaccard_v1_1",
+      "method": "token_jaccard",
+      "threshold": 0.45,
+      "origin": "v1.1 selected"
+    },
+    {
+      "id": "affirmative_hybrid",
+      "method": "affirmative_hybrid",
+      "threshold": 0.65,
+      "origin": "frozen"
+    },
+    {
+      "id": "original_production",
+      "method": "original_production",
+      "threshold": null,
+      "origin": "57cdb319ffa411cbd8ad6b05f2a7d78e79655166"
+    }
+  ],
+  "original_git_commit": "57cdb319ffa411cbd8ad6b05f2a7d78e79655166",
+  "revised_git_commit": "e26567fb9a9e478e98fa63e5b74e15b095802341",
+  "main_git_commit": "2bb032e35efa72c766731d12e8ef20eac3f88b7c",
+  "development_projection_sha256": "2da862771ced3f903fcb4eda27bae656e847f4259a2262a4760eae30cb51b060",
+  "python": "3.11.9",
+  "packages": {
+    "numpy": "2.2.4",
+    "scipy": "1.16.1",
+    "scikit-learn": "1.7.1",
+    "requests": "2.34.2"
+  },
+  "platform": "Linux-7.3.4-zen2-1-zen-x86_64-with-glibc2.44",
+  "work_overlap": 0,
+  "record_overlap": 0,
+  "bootstrap_seed": 20261218,
+  "bootstrap_replicates": 4000,
+  "exposure": "Historical full-corpus exploratory exposure and prior results on this work-disjoint partition."
+}

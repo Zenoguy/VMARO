@@ -1,0 +1,26 @@
+candidate_id,preprint_doi,publication_doi,supervisor_label,reporting_scope
+A07,10.21203/rs.3.rs-299619/v1,10.1016/j.jbc.2021.101456,Confirmed same work,same_work
+A25,10.2337/figshare.16556424.v3,10.2337/db21-0193,Confirmed different works,ancillary_supplement_negative
+A26,10.2337/figshare.17493584.v1,10.2337/dc21-0601,Confirmed different works,ancillary_supplement_negative
+A27,10.2337/figshare.27068230,10.2337/ds24-0025,Confirmed different works,ancillary_supplement_negative
+A28,10.2337/figshare.27901659.v2,10.2337/db24-0641,Confirmed different works,ancillary_supplement_negative
+A29,10.32920/25560546,10.17613/cv0k-1m39,Confirmed different works,ancillary_supplement_negative
+C-A14-1,10.1101/2020.04.07.20055756,10.2196/27248,Confirmed same work,same_work
+A06,10.21203/rs.3.rs-812081/v1,10.1186/s12870-021-03416-5,Confirmed same work,same_work
+A08,10.21203/rs.3.rs-35995/v1,10.1016/j.ecoenv.2021.111946,Confirmed same work,same_work
+A09,10.20944/preprints202305.2059.v1,10.3390/ijerph20126086,Confirmed same work,same_work
+A11,10.20944/preprints202309.0476.v1,10.3390/en16217433,Confirmed same work,same_work
+A12,10.20944/preprints202011.0037.v1,10.3390/en14206561,Confirmed same work,same_work
+A30,10.32920/27948165,10.1111/nhs.12197,Confirmed same work,same_work
+A31,10.32920/27614241,10.1007/978-3-319-71067-9_16-1,Unresolved,excluded_unresolved
+A32,10.32920/28053881.v1,10.1007/978-3-031-17211-3_3,Confirmed same work,same_work
+C-A07-1,10.21203/rs.3.rs-299619/v2,10.1016/j.jbc.2021.101456,Confirmed same work,same_work
+C-A07-2,10.21203/rs.3.rs-299619/v3,10.1016/j.jbc.2021.101456,Confirmed same work,same_work
+C-A25-1,10.2337/figshare.16556424,10.2337/db21-0193,Confirmed different works,ancillary_supplement_negative
+C-A25-2,10.2337/figshare.16556424.v2,10.2337/db21-0193,Confirmed different works,ancillary_supplement_negative
+C-A26-1,10.2337/figshare.17493584,10.2337/dc21-0601,Confirmed different works,ancillary_supplement_negative
+C-A28-1,10.2337/figshare.27901659,10.2337/db24-0641,Confirmed different works,ancillary_supplement_negative
+C-A28-2,10.2337/figshare.27901659.v1,10.2337/db24-0641,Confirmed different works,ancillary_supplement_negative
+C-A30-1,10.32920/27948165.v1,10.1111/nhs.12197,Confirmed same work,same_work
+C-A31-1,10.32920/27614241.v1,10.1007/978-3-319-71067-9_16-1,Unresolved,excluded_unresolved
+C-A32-1,10.32920/28053881,10.1007/978-3-031-17211-3_3,Confirmed same work,same_work

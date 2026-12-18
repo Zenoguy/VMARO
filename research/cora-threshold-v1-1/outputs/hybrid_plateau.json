@@ -1,0 +1,157 @@
+{
+  "raw_cosine_floor": 0.55,
+  "raw_candidates": 13413,
+  "eligible_pairs": 11412,
+  "gate_stats": {
+    "author_supported": {
+      "count": 11201,
+      "min_score": 0.6612046292166919,
+      "max_score": 1.1,
+      "below_065": 0
+    },
+    "publication_only": {
+      "count": 211,
+      "min_score": 0.8215628299568704,
+      "max_score": 1.0,
+      "below_065": 0
+    }
+  },
+  "thresholds": [
+    {
+      "threshold": 0.5,
+      "direct": {
+        "method": "affirmative_hybrid",
+        "kind": "direct",
+        "threshold": 0.5,
+        "tp": 9333,
+        "fp": 2079,
+        "fn": 2239,
+        "precision": 0.8178233438485805,
+        "recall": 0.8065157276183892,
+        "f1": 0.8121301775147929
+      },
+      "group_induced": {
+        "method": "affirmative_hybrid",
+        "kind": "group_induced",
+        "threshold": 0.5,
+        "tp": 8748,
+        "fp": 1986,
+        "fn": 2824,
+        "precision": 0.8149804359977642,
+        "recall": 0.755962668510197,
+        "f1": 0.7843629516721958,
+        "groups": 112,
+        "b3_precision": 0.8752662194426442,
+        "b3_recall": 0.806392450302788,
+        "b3_f1": 0.839418942811333
+      },
+      "singleton_count": 60,
+      "candidate_pairs": 13413,
+      "edge_symmetric_difference_vs_065": 0,
+      "group_symmetric_difference_vs_065": 0,
+      "induced_pair_symmetric_difference_vs_065": 0
+    },
+    {
+      "threshold": 0.55,
+      "direct": {
+        "method": "affirmative_hybrid",
+        "kind": "direct",
+        "threshold": 0.55,
+        "tp": 9333,
+        "fp": 2079,
+        "fn": 2239,
+        "precision": 0.8178233438485805,
+        "recall": 0.8065157276183892,
+        "f1": 0.8121301775147929
+      },
+      "group_induced": {
+        "method": "affirmative_hybrid",
+        "kind": "group_induced",
+        "threshold": 0.55,
+        "tp": 8748,
+        "fp": 1986,
+        "fn": 2824,
+        "precision": 0.8149804359977642,
+        "recall": 0.755962668510197,
+        "f1": 0.7843629516721958,
+        "groups": 112,
+        "b3_precision": 0.8752662194426442,
+        "b3_recall": 0.806392450302788,
+        "b3_f1": 0.839418942811333
+      },
+      "singleton_count": 60,
+      "candidate_pairs": 13413,
+      "edge_symmetric_difference_vs_065": 0,
+      "group_symmetric_difference_vs_065": 0,
+      "induced_pair_symmetric_difference_vs_065": 0
+    },
+    {
+      "threshold": 0.6,
+      "direct": {
+        "method": "affirmative_hybrid",
+        "kind": "direct",
+        "threshold": 0.6,
+        "tp": 9333,
+        "fp": 2079,
+        "fn": 2239,
+        "precision": 0.8178233438485805,
+        "recall": 0.8065157276183892,
+        "f1": 0.8121301775147929
+      },
+      "group_induced": {
+        "method": "affirmative_hybrid",
+        "kind": "group_induced",
+        "threshold": 0.6,
+        "tp": 8748,
+        "fp": 1986,
+        "fn": 2824,
+        "precision": 0.8149804359977642,
+        "recall": 0.755962668510197,
+        "f1": 0.7843629516721958,
+        "groups": 112,
+        "b3_precision": 0.8752662194426442,
+        "b3_recall": 0.806392450302788,
+        "b3_f1": 0.839418942811333
+      },
+      "singleton_count": 60,
+      "candidate_pairs": 13413,
+      "edge_symmetric_difference_vs_065": 0,
+      "group_symmetric_difference_vs_065": 0,
+      "induced_pair_symmetric_difference_vs_065": 0
+    },
+    {
+      "threshold": 0.65,
+      "direct": {
+        "method": "affirmative_hybrid",
+        "kind": "direct",
+        "threshold": 0.65,
+        "tp": 9333,
+        "fp": 2079,
+        "fn": 2239,
+        "precision": 0.8178233438485805,
+        "recall": 0.8065157276183892,
+        "f1": 0.8121301775147929
+      },
+      "group_induced": {
+        "method": "affirmative_hybrid",
+        "kind": "group_induced",
+        "threshold": 0.65,
+        "tp": 8748,
+        "fp": 1986,
+        "fn": 2824,
+        "precision": 0.8149804359977642,
+        "recall": 0.755962668510197,
+        "f1": 0.7843629516721958,
+        "groups": 112,
+        "b3_precision": 0.8752662194426442,
+        "b3_recall": 0.806392450302788,
+        "b3_f1": 0.839418942811333
+      },
+      "singleton_count": 60,
+      "candidate_pairs": 13413,
+      "edge_symmetric_difference_vs_065": 0,
+      "group_symmetric_difference_vs_065": 0,
+      "induced_pair_symmetric_difference_vs_065": 0
+    }
+  ]
+}

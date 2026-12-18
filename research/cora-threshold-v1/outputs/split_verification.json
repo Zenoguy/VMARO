@@ -1,0 +1,23 @@
+{
+  "dataset_sha256": {
+    "cora.csv": "587c8ce5a1d4c2b4c6db1185f5eed7cda89ce0750edf217f2345c9ac6fb056a1",
+    "cora_gt.csv": "a51bfcd6c2a7cc829177bc38e466516e195def5996c50b81b83b3e0080bbc453",
+    "cora-split.csv": "ed6ee497ee5bf7007493c6b10cd88b4daf320be0bf344d00dea3ed3e53e63fb1"
+  },
+  "development": {
+    "records": 783,
+    "works": 56,
+    "positive_pairs": 11572,
+    "sha256": "a506739f6f88650987a23bb1975d7ec910a0b55961a436ff8dcb885560759cf5"
+  },
+  "held_out": {
+    "records": 512,
+    "works": 56,
+    "positive_pairs": 5612,
+    "sha256": "d264d27a008a3cad60f84cd2348cd8fbcbd250e143a91849c58bf6d431e15eb5"
+  },
+  "work_overlap": 0,
+  "record_overlap": 0,
+  "seed": 42,
+  "partition_hash_serialization": "sorted ASCII record IDs, one per line, including trailing newline"
+}

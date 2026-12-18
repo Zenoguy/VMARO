@@ -1,0 +1,18 @@
+{
+  "production": {
+    "full_fp": 3494,
+    "split_fp": 2708,
+    "cross_split_fp": 786,
+    "within_split_added": 0,
+    "within_split_lost": 0,
+    "difference": 786
+  },
+  "hybrid": {
+    "full_fp": 4191,
+    "split_fp": 3292,
+    "cross_split_fp": 899,
+    "within_split_added": 0,
+    "within_split_lost": 0,
+    "difference": 899
+  }
+}

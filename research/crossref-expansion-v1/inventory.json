@@ -1,0 +1,134 @@
+{
+  "baseline_directory": "/home/zenoguy/Desktop/projects/VMARO/cache/baseline-task2/archive/investigator",
+  "files": {
+    "endpoints_completed_utc.txt": {
+      "bytes": 21,
+      "sha256": "916549c8e6841ffb00291ad888cdb1755edb608db43bfa0bf9cb3be0be91d76d"
+    },
+    "nature-other-preprint.json": {
+      "bytes": 7901,
+      "sha256": "bc45040a446f81eaf1c083f04f5af110737b0974235c810b8175952f08eb6a6e"
+    },
+    "preprint.json": {
+      "bytes": 5374,
+      "sha256": "87f056295090805898e0cff0c547271d394bca38a04b77e0798545bd193fff20"
+    },
+    "publication.json": {
+      "bytes": 12420,
+      "sha256": "c8e37d1b2d5815e3bba4a8a5b66d35f9140dd507d799faa750355a9193cb7970"
+    },
+    "relation_scan.json": {
+      "bytes": 1679895,
+      "sha256": "532be79140c3d50aa549b09d5a222d86f7b67fb0e3cb3a3554885574692bf835"
+    },
+    "retrieved_utc.txt": {
+      "bytes": 21,
+      "sha256": "9906dad7f403f29dfaac26bcdada2f3c7369c8518f13154f2132df77a711b954"
+    },
+    "selected.json": {
+      "bytes": 493,
+      "sha256": "87a8ddf61107f2369e699e2c0d246e32037299dfdf0798a3516fae9caa144567"
+    },
+    "target-0.json": {
+      "bytes": 15391,
+      "sha256": "1b4da4f16e03234841cf1da5b48db65801215adf32bf478bd45486a407a62d4d"
+    },
+    "target-1.json": {
+      "bytes": 34171,
+      "sha256": "3228c013c7c9493d60b46e1e223e14d26500cea2086ae1ccd708a36fac93accf"
+    },
+    "target-2.json": {
+      "bytes": 22557,
+      "sha256": "47105c5a7184eea58bca0d9f6686b04684e1d9564ceb54afb74cd223aacd2db6"
+    },
+    "target-3.json": {
+      "bytes": 6455,
+      "sha256": "118a970a9f989157959b3a0f15751194b506282cbab32e62df5599396ad70003"
+    },
+    "target-4.json": {
+      "bytes": 16943,
+      "sha256": "e725f610da9844f6ef8f5dea8d6bfb77925daa9ed28389618e3d33270ee4b94c"
+    },
+    "target-5.json": {
+      "bytes": 19704,
+      "sha256": "75f1fd85c0bca795bd08db9435743d9d6bd17f50d1e0c3f677e7a6638a77a224"
+    },
+    "target-6.json": {
+      "bytes": 22200,
+      "sha256": "cb3ecacaaa6d4c152fa993058e1fc4e9483bca42dbab5bc90716f5fe14be0f43"
+    },
+    "target-7.json": {
+      "bytes": 25981,
+      "sha256": "c524e6a4070c6b7f6dbca356f2767a4a13d2cc75ff8a33bd5244af4eb8d29df3"
+    },
+    "target-8.json": {
+      "bytes": 23331,
+      "sha256": "8301fc038f88205bdd430fa3ab62d63f8911557d29a4f810d903dc0f142b2545"
+    },
+    "target-9.json": {
+      "bytes": 17638,
+      "sha256": "610e5d3b20f48e4af8b850017406ac8c9d2e4ffa78ef3b8ad934f12baec8bdf7"
+    },
+    "targets.txt": {
+      "bytes": 288,
+      "sha256": "a82cbca737f7bf464ba39cb6fcccdcd43da18c5b474eb00604d150fab604a193"
+    },
+    "README.md": {
+      "bytes": 2002,
+      "sha256": "254aa131ba398a57b79b40f2a3519eea6dd078918c646f9752eda4c74a8ac92c"
+    },
+    "doi_ablation.py": {
+      "bytes": 3478,
+      "sha256": "a128fa27655092eda871102618a7dfe764567e951db9fd0cab89f094f26a5c88"
+    },
+    "doi.log": {
+      "bytes": 3327,
+      "sha256": "38f4f46f5407fe3157f277fc04b21921ca2e7fcc7cdd3a1801061f9a16215e6f"
+    }
+  },
+  "scan_items": 1000,
+  "scan_unique_dois": 1000,
+  "scan_message_keys": [
+    "facets",
+    "total-results",
+    "items",
+    "items-per-page",
+    "query"
+  ],
+  "scan_fields": {
+    "DOI": 1000,
+    "type": 1000,
+    "relation": 1000,
+    "title": 1000,
+    "author": 995
+  },
+  "scan_types": {
+    "posted-content": 1000
+  },
+  "doi_targets": 995,
+  "competing_targets": 5,
+  "server_prefixes": {
+    "10.1364": 3,
+    "10.2337": 8,
+    "10.20944": 86,
+    "10.1158": 425,
+    "10.21203": 370,
+    "10.1101": 6,
+    "10.32920": 7,
+    "10.5117": 1,
+    "10.2196": 48,
+    "10.36227": 5,
+    "10.31219": 9,
+    "10.1130": 4,
+    "10.31237": 2,
+    "10.21034": 2,
+    "10.38140": 1,
+    "10.5194": 20,
+    "10.31235": 1,
+    "10.31223": 2
+  },
+  "timestamps": {
+    "endpoints_completed_utc.txt": "2026-11-17T16:51:41Z",
+    "retrieved_utc.txt": "2026-11-17T16:48:36Z"
+  }
+}

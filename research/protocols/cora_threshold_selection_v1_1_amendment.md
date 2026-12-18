@@ -1,0 +1,23 @@
+# Cora threshold selection v1.1 amendment
+
+This development-only boundary investigation was prompted by the completed v1 results. Both lexical comparators selected 0.50, the lower boundary of the v1 grid. The expanded grid is an amendment made after observing those development results. It was outside the original preregistration.
+
+## Frozen inputs and versions
+
+Main at `2bb032e35efa72c766731d12e8ef20eac3f88b7c`. The separate v1.1 detached worktree uses the same paper experiment code at `e26567fb9a9e478e98fa63e5b74e15b095802341`. Use the existing v1 development-only projection and the v1 split fingerprints. Its 783 records from 56 reference works supply 11,572 positive edges. Neither the full Cora input nor held-out labels are inputs to this run. Keep the original v1 protocol, results, selected configuration and checksum intact. Record SHA-256s before scoring.
+
+## Mechanics reviewed before scoring
+
+- **Character TF-IDF.** Archival `reproduction/compare.py:88–93` uses normalized titles, character 3–5 grams, smoothed IDF fitted on development titles, L2-normalized vectors, and a dot product clipped to [0, 1] and rounded to 12 decimals.
+- **Token Jaccard.** Archival `reproduction/compare.py:78–85` divides the intersection of NFKC/casefolded word-token sets by their union. Scores lie in [0, 1] and an empty union scores zero.
+- **Lexical pair generation.** Both methods score all 306,153 unordered development pairs. No separate lexical candidate floor applies to these archival comparators. Thresholding filters scores with `>=` and leaves the candidate universe unchanged. The repository's separate exploratory fuzzy helper has its own 0.50 blocking rule, which is outside these lexical methods.
+- **Grouping.** The v1 lexical selection had direct pairs only. As an explicitly separate v1.1 diagnostic, apply the existing VMARO experimental complete-link implementation to each method's accepted edges, ranking by the original similarity score and breaking ties by ID. Add singleton records for partition metrics. This does not alter direct links or selection. A chain A–B–C cannot combine both groups unless every cross-group edge passes. Group-induced pairs may be a proper subset of direct lexical edges. Connected-component closure is reserved for recovering the supplied reference works. The affirmative hybrid instead retains production seed groups even when some seed edges would fail the lexical gate.
+- **Hybrid.** Keep the candidate floor `cosine >= 0.55 - 1e-12`, author bonus +0.10, evidence gates, conflict veto and complete-link augmentation. An eligible author-supported score therefore starts at about 0.65. Publication-only scores can in principle fall between 0.55 and 0.65. The observed plateau could reflect the absence of eligible scores in that interval or distinct accepted edges with identical aggregate counts. Verify edge and group identities, count publication-only cases, and report which explanation applies. Never score hybrid pairs outside the existing candidate generator.
+
+## Expanded search and reporting
+
+Evaluate cutoffs `0.200, 0.225, 0.250, 0.275, 0.300, 0.325, 0.350, 0.375, 0.400, 0.425, 0.450, 0.475, 0.500` for each lexical method. Keep the actual v1 results from 0.55 through 0.95 in 0.05 steps and verify their direct counts in the current run. V1 has no 0.525 row or intervening 0.025 rows above 0.50. Report candidate count, direct pair counts and metrics, grouped counts and metrics, B³, number of predicted groups and singletons. Label each metric scope and distinguish imported v1 direct rows from freshly computed grouping diagnostics. Selection uses exact maximum development direct F1, then higher precision, then higher cutoff. The hybrid cutoff stays at 0.65 unless an implementation error is found.
+
+For the preidentified 0.50 versus 0.55 contrast, report paired F1 and count differences. Estimate uncertainty with 4,000 paired reference-work bootstrap replicates and seed 20261218. Resample the 56 development works with replacement using the same multiplicities for both operating points. Weight within-work pairs by the work's multiplicity and cross-work pairs by the product of their two multiplicities. The resulting percentile interval is conditional on the fixed scores and split. The IDF is not refitted per replicate, and no pair-level independence or equivalence claim is assumed. Without a specified cost or equivalence margin, practical relevance is described by the magnitude and the added TP and FP.
+
+Use the development gold to describe score distributions and deterministic examples of gained true positives and additional false positives below 0.50. Freeze the successor configuration and checksum after the development run. Stop before all held-out execution.

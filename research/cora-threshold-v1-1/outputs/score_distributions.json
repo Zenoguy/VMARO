@@ -1,0 +1,525 @@
+{
+  "bin_rule": "lower inclusive, upper exclusive except final inclusive bin",
+  "lexical": {
+    "character_tfidf": {
+      "gold_positive": {
+        "count": 11572,
+        "zero": 122,
+        "one": 9012,
+        "quantiles": {
+          "p10": 0.7479154218524,
+          "p25": 1.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p90": 1.0
+        },
+        "bins": [
+          {
+            "lower": 0,
+            "upper": 0.2,
+            "count": 373
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.225,
+            "count": 0
+          },
+          {
+            "lower": 0.225,
+            "upper": 0.25,
+            "count": 0
+          },
+          {
+            "lower": 0.25,
+            "upper": 0.275,
+            "count": 0
+          },
+          {
+            "lower": 0.275,
+            "upper": 0.3,
+            "count": 52
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.325,
+            "count": 0
+          },
+          {
+            "lower": 0.325,
+            "upper": 0.35,
+            "count": 0
+          },
+          {
+            "lower": 0.35,
+            "upper": 0.375,
+            "count": 2
+          },
+          {
+            "lower": 0.375,
+            "upper": 0.4,
+            "count": 3
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.425,
+            "count": 0
+          },
+          {
+            "lower": 0.425,
+            "upper": 0.45,
+            "count": 1
+          },
+          {
+            "lower": 0.45,
+            "upper": 0.475,
+            "count": 23
+          },
+          {
+            "lower": 0.475,
+            "upper": 0.5,
+            "count": 1
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.55,
+            "count": 14
+          },
+          {
+            "lower": 0.55,
+            "upper": 0.6,
+            "count": 98
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.65,
+            "count": 100
+          },
+          {
+            "lower": 0.65,
+            "upper": 0.7,
+            "count": 296
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.75,
+            "count": 196
+          },
+          {
+            "lower": 0.75,
+            "upper": 0.8,
+            "count": 315
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.85,
+            "count": 350
+          },
+          {
+            "lower": 0.85,
+            "upper": 0.9,
+            "count": 327
+          },
+          {
+            "lower": 0.9,
+            "upper": 0.95,
+            "count": 215
+          },
+          {
+            "lower": 0.95,
+            "upper": 1.0,
+            "count": 9206
+          }
+        ]
+      },
+      "other_pair": {
+        "count": 294581,
+        "zero": 8582,
+        "one": 1944,
+        "quantiles": {
+          "p10": 0.005141563123,
+          "p25": 0.011699434453,
+          "median": 0.024225165918,
+          "p75": 0.051646111163,
+          "p90": 0.149045076808
+        },
+        "bins": [
+          {
+            "lower": 0,
+            "upper": 0.2,
+            "count": 281224
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.225,
+            "count": 1142
+          },
+          {
+            "lower": 0.225,
+            "upper": 0.25,
+            "count": 3991
+          },
+          {
+            "lower": 0.25,
+            "upper": 0.275,
+            "count": 1182
+          },
+          {
+            "lower": 0.275,
+            "upper": 0.3,
+            "count": 3439
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.325,
+            "count": 63
+          },
+          {
+            "lower": 0.325,
+            "upper": 0.35,
+            "count": 125
+          },
+          {
+            "lower": 0.35,
+            "upper": 0.375,
+            "count": 50
+          },
+          {
+            "lower": 0.375,
+            "upper": 0.4,
+            "count": 64
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.425,
+            "count": 612
+          },
+          {
+            "lower": 0.425,
+            "upper": 0.45,
+            "count": 3
+          },
+          {
+            "lower": 0.45,
+            "upper": 0.475,
+            "count": 374
+          },
+          {
+            "lower": 0.475,
+            "upper": 0.5,
+            "count": 1
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.55,
+            "count": 1
+          },
+          {
+            "lower": 0.55,
+            "upper": 0.6,
+            "count": 2
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.65,
+            "count": 45
+          },
+          {
+            "lower": 0.65,
+            "upper": 0.7,
+            "count": 6
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.75,
+            "count": 42
+          },
+          {
+            "lower": 0.75,
+            "upper": 0.8,
+            "count": 32
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.85,
+            "count": 61
+          },
+          {
+            "lower": 0.85,
+            "upper": 0.9,
+            "count": 178
+          },
+          {
+            "lower": 0.9,
+            "upper": 0.95,
+            "count": 0
+          },
+          {
+            "lower": 0.95,
+            "upper": 1.0,
+            "count": 1944
+          }
+        ]
+      }
+    },
+    "token_jaccard": {
+      "gold_positive": {
+        "count": 11572,
+        "zero": 185,
+        "one": 8805,
+        "quantiles": {
+          "p10": 0.6,
+          "p25": 1.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p90": 1.0
+        },
+        "bins": [
+          {
+            "lower": 0,
+            "upper": 0.2,
+            "count": 376
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.225,
+            "count": 51
+          },
+          {
+            "lower": 0.225,
+            "upper": 0.25,
+            "count": 0
+          },
+          {
+            "lower": 0.25,
+            "upper": 0.275,
+            "count": 17
+          },
+          {
+            "lower": 0.275,
+            "upper": 0.3,
+            "count": 1
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.325,
+            "count": 2
+          },
+          {
+            "lower": 0.325,
+            "upper": 0.35,
+            "count": 8
+          },
+          {
+            "lower": 0.35,
+            "upper": 0.375,
+            "count": 21
+          },
+          {
+            "lower": 0.375,
+            "upper": 0.4,
+            "count": 23
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.425,
+            "count": 11
+          },
+          {
+            "lower": 0.425,
+            "upper": 0.45,
+            "count": 10
+          },
+          {
+            "lower": 0.45,
+            "upper": 0.475,
+            "count": 52
+          },
+          {
+            "lower": 0.475,
+            "upper": 0.5,
+            "count": 0
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.55,
+            "count": 112
+          },
+          {
+            "lower": 0.55,
+            "upper": 0.6,
+            "count": 398
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.65,
+            "count": 371
+          },
+          {
+            "lower": 0.65,
+            "upper": 0.7,
+            "count": 12
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.75,
+            "count": 413
+          },
+          {
+            "lower": 0.75,
+            "upper": 0.8,
+            "count": 183
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.85,
+            "count": 346
+          },
+          {
+            "lower": 0.85,
+            "upper": 0.9,
+            "count": 180
+          },
+          {
+            "lower": 0.9,
+            "upper": 0.95,
+            "count": 180
+          },
+          {
+            "lower": 0.95,
+            "upper": 1.0,
+            "count": 8805
+          }
+        ]
+      },
+      "other_pair": {
+        "count": 294581,
+        "zero": 118458,
+        "one": 1902,
+        "quantiles": {
+          "p10": 0.0,
+          "p25": 0.0,
+          "median": 0.058823529411764705,
+          "p75": 0.10526315789473684,
+          "p90": 0.2
+        },
+        "bins": [
+          {
+            "lower": 0,
+            "upper": 0.2,
+            "count": 264789
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.225,
+            "count": 14476
+          },
+          {
+            "lower": 0.225,
+            "upper": 0.25,
+            "count": 3029
+          },
+          {
+            "lower": 0.25,
+            "upper": 0.275,
+            "count": 5754
+          },
+          {
+            "lower": 0.275,
+            "upper": 0.3,
+            "count": 11
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.325,
+            "count": 576
+          },
+          {
+            "lower": 0.325,
+            "upper": 0.35,
+            "count": 203
+          },
+          {
+            "lower": 0.35,
+            "upper": 0.375,
+            "count": 179
+          },
+          {
+            "lower": 0.375,
+            "upper": 0.4,
+            "count": 2558
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.425,
+            "count": 14
+          },
+          {
+            "lower": 0.425,
+            "upper": 0.45,
+            "count": 686
+          },
+          {
+            "lower": 0.45,
+            "upper": 0.475,
+            "count": 6
+          },
+          {
+            "lower": 0.475,
+            "upper": 0.5,
+            "count": 0
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.55,
+            "count": 0
+          },
+          {
+            "lower": 0.55,
+            "upper": 0.6,
+            "count": 4
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.65,
+            "count": 56
+          },
+          {
+            "lower": 0.65,
+            "upper": 0.7,
+            "count": 0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.75,
+            "count": 132
+          },
+          {
+            "lower": 0.75,
+            "upper": 0.8,
+            "count": 47
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.85,
+            "count": 95
+          },
+          {
+            "lower": 0.85,
+            "upper": 0.9,
+            "count": 22
+          },
+          {
+            "lower": 0.9,
+            "upper": 0.95,
+            "count": 42
+          },
+          {
+            "lower": 0.95,
+            "upper": 1.0,
+            "count": 1902
+          }
+        ]
+      }
+    }
+  }
+}

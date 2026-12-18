@@ -1,0 +1,68 @@
+{
+  "leads": 53,
+  "screened_in": 45,
+  "records_all": 86,
+  "records_screened_in": 70,
+  "unique_dois_all": 86,
+  "unique_dois_screened_in": 70,
+  "confirmed_distinct_positive_works": 15,
+  "dependency_blocks": 27,
+  "labels": {
+    "Not adjudicated (excluded)": 8,
+    "Confirmed same work": 16,
+    "Ambiguous/unresolved": 25,
+    "Confirmed different works": 4
+  },
+  "categories": {
+    "A": {
+      "Not adjudicated (excluded)": 8,
+      "Confirmed same work": 10,
+      "Ambiguous/unresolved": 14
+    },
+    "B": {
+      "Confirmed same work": 5
+    },
+    "C": {
+      "Ambiguous/unresolved": 11,
+      "Confirmed same work": 1
+    },
+    "D": {
+      "Confirmed different works": 4
+    }
+  },
+  "incomplete_screened_in": 1,
+  "competing_or_related_claim_publications": 9,
+  "capture_statuses": {
+    "200": 106,
+    "404": 1,
+    "202": 4,
+    "203": 1
+  },
+  "unresolved_ids": [
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A11",
+    "A12",
+    "A25",
+    "A26",
+    "A27",
+    "A28",
+    "A29",
+    "A30",
+    "A31",
+    "A32",
+    "C-A07-1",
+    "C-A07-2",
+    "C-A14-1",
+    "C-A25-1",
+    "C-A25-2",
+    "C-A26-1",
+    "C-A28-1",
+    "C-A28-2",
+    "C-A30-1",
+    "C-A31-1",
+    "C-A32-1"
+  ]
+}

@@ -1,0 +1,16 @@
+# Frozen Cora held-out error analysis
+
+Errors use the supplied Cora references. The flags below describe possible mechanisms. They can overlap, and disagreement with a gold work boundary is not a bibliographic adjudication. `errors.json` supplies totals, flag counts and up to two deterministic examples per flag for each condition and scope.
+
+| Error pattern | Example or count |
+|---|---|
+| High title similarity across gold works | IDs **285 and 315** differ mainly in “applicationto” versus “application to” in the same boosting title. Their development-fitted character similarity was **.977484**. The gold separates the records, so this is a counted false link even with compatible authors. At the v1.1 settings, 1,488 direct FP for each lexical method triggered the high-title-similarity flag. |
+| Author mismatch and parsing | IDs **285 and 1256** have similar boosting titles with swapped first authors and belong to different reference works. Jaccard .450 links them directly. The author conflict flag also occurs on gold positives when ordering or spelling varies. The hybrid rejected gold pair **285 and 306** with the apparent swapped-order conflict. |
+| DOI-related cases | Every Cora DOI value in the experiment is blank by design. DOI ambiguity and same-DOI or relationship behavior cannot be classified here. |
+| Version terminology | ID **396** refers to an extended abstract inside a verbose citation string. With ID **390**, Cora supplies a positive match. Jaccard scores **.351352** and misses it at .450. The terminology flags a possible version relationship for review. It does not establish the source relationship. |
+| Numbered-part conflicts | No numbered-part conflict was flagged among the evaluated errors using the existing explicit numeric-part detector. That detector has narrow scope and the run did not apply a numbered-part veto. |
+| Incomplete or unusable evidence | At hybrid .650, 1,280 direct missed gold links involved a record without a usable author roster or parsed publication key. Missing publication fields alone do not prove why a pair failed, since compatible authors can satisfy the gate. |
+| Grouping-related changes | At TF-IDF .475, 14 gold direct links were absent from the final groups, including **1260–1270**. Jaccard .450 lost 11 gold direct links during grouping. At hybrid .650, 339 gold direct links did not survive seed-based grouping while 302 gold links absent from direct gated predictions were present in the groups. The net change was 37 fewer group-induced TP. This difference arises under the existing group rules and does not establish that every excluded eligible edge should be merged. |
+| Low-title-similarity duplicates and noisy labels | IDs **15 and 52** share a gold work but contain “how to use expert advice” and “on-line predic tion and conversion strategies”; both lexical similarities are zero. At both v1.1 lexical cutoffs and in the hybrid direct output, 751 missed pairs fall below both frozen lexical thresholds. |
+
+Lowering TF-IDF from .500 to .475 added 90 direct links on this partition, with 76 false links under the supplied reference. Lowering Jaccard from .500 to .450 added two direct links, one true and one false. Group-induced counts and B³ are reported separately. No example or flag was used to adjust any condition.

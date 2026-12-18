@@ -1,0 +1,18 @@
+# Crossref expansion dataset schema
+
+The candidate unit is a directed preprint-to-publication comparison. Direction comes from the planned record roles, rather than alphabetical DOI order. Each canonical DOI is lowercased for identity and carries the original source response for audit.
+
+| Artifact | Key | Contents |
+|---|---|---|
+| `frame_selection.json` | `candidate_id` | Selected archive scan item, claimant prefix, deterministic order hash, eligible prefix counts, original scan SHA-256 and baseline-reserved DOIs. |
+| `records.json` | `record_id` | Canonical DOI, observed metadata source, title, author roster, partial ISO date and source field, venue or preprint-host label, work type, source landing URL, registry-specific relation objects and retrieval provenance. For preprints the venue label can be the group title or depositor if the container is empty. This is a display label rather than independent evidence of venue. |
+| `candidate_manifest.json` / `.csv` | `candidate_id` | Lead frame, preprint and publication DOI, case and dependency block IDs, provisional work IDs, screening status, preliminary evidence label, confidence, explicit relationship directions, missing fields, and author review note. CSV denormalizes both endpoint records and capture fields. |
+| `independent_evidence.json` | `candidate_id` | Public source URLs, relationship rationale, evidence method, confidence, observation record time, and associated capture references. Browser-observed statements and saved HTTP bodies are identified separately when the endpoint did not deliver an evidence page. |
+| `retrieval_log.json`, `extra_retrieval_log.json` | Capture `id` | Source, request and effective URLs, HTTP status, UTC retrieval time, snapshot path, SHA-256 and curl error where present. The body is preserved even if it is a failed request or an access interstitial. |
+| Author workbook | `candidate_id` | One review row for each eligible candidate. Reviewer name, independent label, confidence, evidence, final label and disagreement-resolution fields start blank. Exclusions remain in the Candidates tab. |
+
+Frame A comes from the archived Crossref relationship scan. B contains independently discovered arXiv/publication pairs. C adds observed claimants from the selected publication's endpoint. D uses literature-supported contrast pairs. Incompleteness and ambiguity cross-cut those frames. The label values are `Confirmed same work`, `Confirmed different works`, `Ambiguous/unresolved`, and `Not adjudicated (excluded)`. The first two are preliminary evidence-backed labels, pending author sign-off.
+
+`case_id` groups related claimant rows or paired hard-negative orientations. `dependency_block` joins all eligible comparisons sharing any record, including positive and negative rows. `preprint_review_work_id` and `publication_review_work_id` are provisional work identities inferred only from evidence-supported positive links. Empty values denote unassigned identity. Distinct DOI rows can refer to the same scholarly work. When final adjudication discovers the same work across separate blocks, merge those blocks before any uncertainty calculation.
+
+A Crossref relationship object of `{}` means the observed deposit has no relation object or entries. `null` means unavailable from that registry, including DataCite preprints and HTTP failures. A depositor's direction, relationship type or endpoint type is an observed field, never an identity label. Raw snapshots preserve exact values, and normalization in the manifest is used only to index and display them. Timestamp strings identify capture time and metadata fields identify published/posted time separately.

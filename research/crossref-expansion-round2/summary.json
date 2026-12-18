@@ -1,0 +1,82 @@
+{
+  "candidates": 28,
+  "records": 46,
+  "provisional_work_targets": 22,
+  "potential_positive_work_targets": 15,
+  "lead_classes": {
+    "Potential positive": 15,
+    "Unresolved": 9,
+    "Potential ordinary hard negative": 4
+  },
+  "negative_blocks": 4,
+  "competing_sequences": 2,
+  "relation_by_class": {
+    "Potential ordinary hard negative": {
+      "No Crossref publication edge; DataCite arXiv preprint": 3,
+      "No usable edge in captured Crossref endpoints": 1
+    },
+    "Potential positive": {
+      "Observed Crossref edge": 9,
+      "No Crossref publication edge; DataCite arXiv preprint": 6
+    },
+    "Unresolved": {
+      "Observed Crossref edge": 9
+    }
+  },
+  "publication_publishers": {
+    "Copernicus GmbH": 3,
+    "ScopeMed": 1,
+    "Zenodo": 1,
+    "Wiley": 2,
+    "Springer Science and Business Media LLC": 3,
+    "Frontiers Media SA": 1,
+    "Life Science Alliance, LLC": 1,
+    "Emerald": 1,
+    "American Astronomical Society": 2,
+    "American Physical Society (APS)": 2,
+    "Association for Computational Linguistics": 2,
+    "Massachusetts Medical Society": 1,
+    "SAGE Publications": 1,
+    "Public Library of Science (PLoS)": 1
+  },
+  "publication_venues": {
+    "Atmospheric Measurement Techniques": 1,
+    "Solid Earth": 1,
+    "Earth System Science Data": 1,
+    "Jordan Journal of Electrical Engineering": 1,
+    "Unresolved": 1,
+    "Developmental Psychobiology": 1,
+    "Scientific Reports": 2,
+    "Business Strategy and the Environment": 1,
+    "Frontiers in Oral Health": 1,
+    "Life Science Alliance": 1,
+    "Quarterly Journal of Political Science": 1,
+    "The Astrophysical Journal Letters": 2,
+    "Physical Review Letters": 2,
+    "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics": 1,
+    "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)": 1,
+    "New England Journal of Medicine": 1,
+    "Advances in Methods and Practices in Psychological Science": 1,
+    "The International Journal of Life Cycle Assessment": 1,
+    "PLOS Pathogens": 1
+  },
+  "preprint_repositories": {
+    "Copernicus / EGUsphere": 3,
+    "Preprints.org": 3,
+    "Research Square": 8,
+    "bioRxiv": 1,
+    "SocArXiv": 1,
+    "arXiv": 6,
+    "medRxiv": 1,
+    "PsyArXiv": 1
+  },
+  "snapshot_http_status": {
+    "200": 85,
+    "403": 4,
+    "203": 1,
+    "429": 22,
+    "400": 7,
+    "000": 2,
+    "404": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "archive": "/home/zenoguy/Desktop/projects/VMARO/cache/crossref-author-review-v1/outputs/crossref-author-review-v1/VMARO_Crossref_Supervisor_Adjudication_Package.zip",
+  "archive_sha256": "cb02bf3edcf339218b490e4a33b3dcd0c76e70aeba0edc0c2b19acb56e9b0adc",
+  "workbook": "crossref_author_review_supervisor_completed.xlsx",
+  "workbook_sha256": "aaf4ee0eeb5af54be5ab2bfab410d160e3fbe0679ba7584f2d93913ccf37f865",
+  "authority_sheet": "Supervisor decisions",
+  "cross_checked_sheet": "Review queue",
+  "counts": {
+    "same_work": 13,
+    "ancillary_supplement_negative": 10,
+    "excluded_unresolved": 2
+  },
+  "excluded_unresolved": [
+    "A31",
+    "C-A31-1"
+  ]
+}

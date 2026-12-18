@@ -1,0 +1,54 @@
+candidate_id,case_id,preprint_doi,publication_doi,screen_status,evidence_label,dependency_block,metadata_status,evidence_url,evidence_other_url
+A01,A01,10.1158/0008-5472.c.6505871.v1,10.1158/0008-5472.can-13-2563,Excluded,Not adjudicated (excluded),,Explicit Crossref edge observed,,
+A02,A02,10.1158/2767-9764.22544777.v1,10.1158/2767-9764.crc-21-0100,Excluded,Not adjudicated (excluded),,Explicit Crossref edge observed,,
+A03,A03,10.1158/1078-0432.22472669.v1,10.1158/1078-0432.ccr-19-1127,Excluded,Not adjudicated (excluded),,Explicit Crossref edge observed,,
+A04,A04,10.1158/1541-7786.c.6539928,10.1158/1541-7786.mcr-14-0334,Excluded,Not adjudicated (excluded),,Explicit Crossref edge observed,,
+A05,A05,10.21203/rs.3.rs-2893081/v1,10.1007/s00723-023-01553-8,Under author review,Confirmed same work,K004,Explicit Crossref edge observed,https://assets-eu.researchsquare.com/files/rs-2893081/v1_covered_ffda2c42-6ed9-49ee-b186-b9667c4a51d3.pdf?c=1697492740#page=1,https://pubmed.ncbi.nlm.nih.gov/37214947/
+A06,A06,10.21203/rs.3.rs-812081/v1,10.1186/s12870-021-03416-5,Under author review,Ambiguous/unresolved,K010,Explicit Crossref edge observed,,
+A07,A07,10.21203/rs.3.rs-299619/v1,10.1016/j.jbc.2021.101456,Under author review,Ambiguous/unresolved,K006,Explicit Crossref edge observed,,
+A08,A08,10.21203/rs.3.rs-35995/v1,10.1016/j.ecoenv.2021.111946,Under author review,Ambiguous/unresolved,K005,Explicit Crossref edge observed,,
+A09,A09,10.20944/preprints202305.2059.v1,10.3390/ijerph20126086,Under author review,Ambiguous/unresolved,K015,Explicit Crossref edge observed,,
+A10,A10,10.20944/preprints202112.0254.v1,10.3390/polym14020252,Under author review,Confirmed same work,K014,Explicit Crossref edge observed,https://www.preprints.org/manuscript/202112.0254,https://www.mdpi.com/2073-4360/14/2/252
+A11,A11,10.20944/preprints202309.0476.v1,10.3390/en16217433,Under author review,Ambiguous/unresolved,K016,Explicit Crossref edge observed,,
+A12,A12,10.20944/preprints202011.0037.v1,10.3390/en14206561,Under author review,Ambiguous/unresolved,K013,Explicit Crossref edge observed,,
+A13,A13,10.2196/preprints.24887,10.2196/24887,Under author review,Confirmed same work,K017,Explicit Crossref edge observed,https://www.researchprotocols.org/2021/6/e24887/authors,https://preprints.jmir.org/preprint/24887
+A14,A14,10.2196/preprints.27248,10.2196/27248,Under author review,Confirmed same work,K007,Explicit Crossref edge observed,https://preprints.jmir.org/preprint/27248/accepted,https://doi.org/10.2196/27248
+A15,A15,10.2196/preprints.34674,10.2196/34674,Under author review,Confirmed same work,K018,Explicit Crossref edge observed,https://humanfactors.jmir.org/2022/1/e34674/,https://preprints.jmir.org/preprint/34674/accepted
+A16,A16,10.2196/preprints.64893,10.2196/64893,Under author review,Confirmed same work,K019,Explicit Crossref edge observed,https://preprints.jmir.org/preprint/64893,https://doi.org/10.2196/64893
+A17,A17,10.5194/gmd-2021-377,10.5194/gmd-15-4689-2022,Under author review,Confirmed same work,K026,Explicit Crossref edge observed,https://gmd.copernicus.org/articles/15/4689/2022/gmd-15-4689-2022-discussion.html,https://gmd.copernicus.org/preprints/gmd-2021-377/gmd-2021-377.pdf
+A18,A18,10.5194/egusphere-2023-613,10.5194/amt-16-5249-2023,Under author review,Confirmed same work,K025,Explicit Crossref edge observed,https://egusphere.copernicus.org/preprints/2023/egusphere-2023-613/,https://amt.copernicus.org/articles/16/5249/2023/
+A19,A19,10.5194/mr-2019-3,10.5194/mr-1-1-2020,Under author review,Confirmed same work,K024,Explicit Crossref edge observed,https://mr.copernicus.org/articles/1/1/2020/mr-1-1-2020-discussion.html,https://mr.copernicus.org/preprints/mr-2019-3/mr-2019-3-supplement.pdf
+A20,A20,10.5194/hgss-2023-14,10.5194/hgss-15-27-2024,Under author review,Confirmed same work,K027,Explicit Crossref edge observed,https://hgss.copernicus.org/articles/15/27/2024/hgss-15-27-2024-discussion.html,https://doi.org/10.5194/hgss-2023-14
+A21,A21,10.31219/osf.io/j67kq,10.31014/aior.1991.03.04.241,Excluded,Not adjudicated (excluded),,Explicit Crossref edge observed,,
+A22,A22,10.31219/osf.io/j28d4,10.31014/aior.1992.03.04.310,Excluded,Not adjudicated (excluded),,Explicit Crossref edge observed,,
+A23,A23,10.31219/osf.io/sdxqv,10.2139/ssrn.3496392,Excluded,Not adjudicated (excluded),,Explicit Crossref edge observed,,
+A24,A24,10.31219/osf.io/5cxh2,10.31014/aior.1991.05.04.387,Excluded,Not adjudicated (excluded),,Explicit Crossref edge observed,,
+A25,A25,10.2337/figshare.16556424.v3,10.2337/db21-0193,Under author review,Ambiguous/unresolved,K020,Explicit Crossref edge observed,,
+A26,A26,10.2337/figshare.17493584.v1,10.2337/dc21-0601,Under author review,Ambiguous/unresolved,K022,Explicit Crossref edge observed,,
+A27,A27,10.2337/figshare.27068230,10.2337/ds24-0025,Under author review,Ambiguous/unresolved,K023,Explicit Crossref edge observed,,
+A28,A28,10.2337/figshare.27901659.v2,10.2337/db24-0641,Under author review,Ambiguous/unresolved,K021,Explicit Crossref edge observed,,
+A29,A29,10.32920/25560546,10.17613/cv0k-1m39,Under author review,Ambiguous/unresolved,K011,Explicit Crossref edge observed,,
+A30,A30,10.32920/27948165,10.1111/nhs.12197,Under author review,Ambiguous/unresolved,K009,Explicit Crossref edge observed,,
+A31,A31,10.32920/27614241,10.1007/978-3-319-71067-9_16-1,Under author review,Ambiguous/unresolved,K003,Explicit Crossref edge observed,,
+A32,A32,10.32920/28053881.v1,10.1007/978-3-031-17211-3_3,Under author review,Ambiguous/unresolved,K001,Explicit Crossref edge observed,,
+C-A07-1,A07,10.21203/rs.3.rs-299619/v2,10.1016/j.jbc.2021.101456,Under author review,Ambiguous/unresolved,K006,Explicit Crossref edge observed,,
+C-A07-2,A07,10.21203/rs.3.rs-299619/v3,10.1016/j.jbc.2021.101456,Under author review,Ambiguous/unresolved,K006,Explicit Crossref edge observed,,
+C-A14-1,A14,10.1101/2020.04.07.20055756,10.2196/27248,Under author review,Ambiguous/unresolved,K007,Explicit Crossref edge observed,,
+C-A19-1,A19,10.26434/chemrxiv.9643154.v1,10.5194/mr-1-1-2020,Under author review,Confirmed same work,K024,Explicit Crossref edge observed,https://mr.copernicus.org/preprints/mr-2019-3/mr-2019-3-supplement.pdf#page=7,https://doi.org/10.26434/chemrxiv.9643154.v1
+C-A25-1,A25,10.2337/figshare.16556424,10.2337/db21-0193,Under author review,Ambiguous/unresolved,K020,Explicit Crossref edge observed,,
+C-A25-2,A25,10.2337/figshare.16556424.v2,10.2337/db21-0193,Under author review,Ambiguous/unresolved,K020,Explicit Crossref edge observed,,
+C-A26-1,A26,10.2337/figshare.17493584,10.2337/dc21-0601,Under author review,Ambiguous/unresolved,K022,Explicit Crossref edge observed,,
+C-A28-1,A28,10.2337/figshare.27901659,10.2337/db24-0641,Under author review,Ambiguous/unresolved,K021,Explicit Crossref edge observed,,
+C-A28-2,A28,10.2337/figshare.27901659.v1,10.2337/db24-0641,Under author review,Ambiguous/unresolved,K021,Explicit Crossref edge observed,,
+C-A30-1,A30,10.32920/27948165.v1,10.1111/nhs.12197,Under author review,Ambiguous/unresolved,K009,Explicit Crossref edge observed,,
+C-A31-1,A31,10.32920/27614241.v1,10.1007/978-3-319-71067-9_16-1,Under author review,Ambiguous/unresolved,K003,Explicit Crossref edge observed,,
+C-A32-1,A32,10.32920/28053881,10.1007/978-3-031-17211-3_3,Under author review,Ambiguous/unresolved,K001,Explicit Crossref edge observed,,
+B01,B01,10.48550/arxiv.1810.04805,10.18653/v1/n19-1423,Under author review,Confirmed same work,K012,Crossref publication has no matching edge; preprint is DataCite,https://arxiv.org/abs/1810.04805,https://aclanthology.org/N19-1423/
+B02,B02,10.48550/arxiv.1512.03385,10.1109/cvpr.2016.90,Under author review,Confirmed same work,K002,Crossref publication has no matching edge; preprint is DataCite,https://arxiv.org/abs/1512.03385,https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf#page=1
+B03,B03,10.48550/arxiv.1603.05027,10.1007/978-3-319-46493-0_38,Under author review,Confirmed same work,K002,Crossref publication has no matching edge; preprint is DataCite,https://arxiv.org/abs/1603.05027,https://link.springer.com/chapter/10.1007/978-3-319-46493-0_38
+B04,B04,10.48550/arxiv.1504.08083,10.1109/iccv.2015.169,Under author review,Confirmed same work,K008,Crossref publication has no matching edge; preprint is DataCite,https://arxiv.org/abs/1504.08083,https://www.cv-foundation.org/openaccess/content_iccv_2015/html/Girshick_Fast_R-CNN_ICCV_2015_paper.html
+B05,B05,10.48550/arxiv.1506.01497,10.1109/tpami.2016.2577031,Under author review,Confirmed same work,K008,Crossref publication has no matching edge; preprint is DataCite,https://arxiv.org/abs/1506.01497,https://pubmed.ncbi.nlm.nih.gov/27295650/
+D01,D-residual,10.48550/arxiv.1512.03385,10.1007/978-3-319-46493-0_38,Under author review,Confirmed different works,K002,Crossref publication has no matching edge; preprint is DataCite,https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf#page=1,https://link.springer.com/chapter/10.1007/978-3-319-46493-0_38
+D02,D-residual,10.48550/arxiv.1603.05027,10.1109/cvpr.2016.90,Under author review,Confirmed different works,K002,Crossref publication has no matching edge; preprint is DataCite,https://link.springer.com/chapter/10.1007/978-3-319-46493-0_38,https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf#page=1
+D03,D-region,10.48550/arxiv.1504.08083,10.1109/tpami.2016.2577031,Under author review,Confirmed different works,K008,Crossref publication has no matching edge; preprint is DataCite,https://www.cv-foundation.org/openaccess/content_iccv_2015/html/Girshick_Fast_R-CNN_ICCV_2015_paper.html,https://pubmed.ncbi.nlm.nih.gov/27295650/
+D04,D-region,10.48550/arxiv.1506.01497,10.1109/iccv.2015.169,Under author review,Confirmed different works,K008,Crossref publication has no matching edge; preprint is DataCite,https://pubmed.ncbi.nlm.nih.gov/27295650/,https://www.cv-foundation.org/openaccess/content_iccv_2015/html/Girshick_Fast_R-CNN_ICCV_2015_paper.html

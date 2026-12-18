@@ -1,0 +1,121 @@
+{
+  "total": 25,
+  "labels": {
+    "same_work": 13,
+    "ancillary_supplement_negative": 10,
+    "excluded_unresolved": 2
+  },
+  "positive_pairs": 13,
+  "positive_work_groups": 9,
+  "positive_pairs_breakdown": {
+    "publisher": {
+      "Elsevier BV": 4,
+      "JMIR Publications Inc.": 1,
+      "Springer Science and Business Media LLC": 1,
+      "MDPI AG": 3,
+      "Wiley": 2,
+      "Springer International Publishing": 2
+    },
+    "venue": {
+      "Journal of Biological Chemistry": 3,
+      "JMIR Formative Research": 1,
+      "BMC Plant Biology": 1,
+      "Ecotoxicology and Environmental Safety": 1,
+      "International Journal of Environmental Research and Public Health": 1,
+      "Energies": 2,
+      "Nursing & Health Sciences": 2,
+      "Palgrave Macmillan Studies in Family and Intimate Life": 2
+    },
+    "venue_type": {
+      "journal-article": 11,
+      "book-chapter": 2
+    },
+    "year": {
+      "2022": 5,
+      "2021": 2,
+      "2023": 4,
+      "2015": 2
+    },
+    "repository": {
+      "Research Square": 5,
+      "medRxiv": 1,
+      "Preprints.org": 3,
+      "TMU repository": 4
+    },
+    "discipline": {
+      "Reproductive biology": 3,
+      "Digital health": 1,
+      "Plant genomics": 1,
+      "Environmental toxicology": 1,
+      "Environmental public health": 1,
+      "Wireless engineering": 1,
+      "Control engineering": 1,
+      "Nursing / social health": 2,
+      "Gender studies / humanities": 2
+    },
+    "relation": {
+      "Explicit Crossref edge observed": 13
+    },
+    "completeness": {
+      "Captured core fields present": 13
+    }
+  },
+  "positive_work_breakdown": {
+    "publisher": {
+      "Elsevier BV": 2,
+      "JMIR Publications Inc.": 1,
+      "Springer Science and Business Media LLC": 1,
+      "MDPI AG": 3,
+      "Wiley": 1,
+      "Springer International Publishing": 1
+    },
+    "venue": {
+      "Journal of Biological Chemistry": 1,
+      "JMIR Formative Research": 1,
+      "BMC Plant Biology": 1,
+      "Ecotoxicology and Environmental Safety": 1,
+      "International Journal of Environmental Research and Public Health": 1,
+      "Energies": 2,
+      "Nursing & Health Sciences": 1,
+      "Palgrave Macmillan Studies in Family and Intimate Life": 1
+    },
+    "venue_type": {
+      "journal-article": 8,
+      "book-chapter": 1
+    },
+    "year": {
+      "2022": 3,
+      "2021": 2,
+      "2023": 3,
+      "2015": 1
+    },
+    "repository": {
+      "Research Square": 3,
+      "medRxiv": 1,
+      "Preprints.org": 3,
+      "TMU repository": 2
+    },
+    "discipline": {
+      "Reproductive biology": 1,
+      "Digital health": 1,
+      "Plant genomics": 1,
+      "Environmental toxicology": 1,
+      "Environmental public health": 1,
+      "Wireless engineering": 1,
+      "Control engineering": 1,
+      "Nursing / social health": 1,
+      "Gender studies / humanities": 1
+    },
+    "relation": {
+      "Explicit Crossref edge observed": 9
+    },
+    "completeness": {
+      "Captured core fields present": 9
+    }
+  },
+  "prior_discovery_records": 86,
+  "unresolved": [
+    "A31",
+    "C-A31-1"
+  ]
+}

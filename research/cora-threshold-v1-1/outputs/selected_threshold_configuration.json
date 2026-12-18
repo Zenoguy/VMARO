@@ -1,0 +1,176 @@
+{
+  "protocol": "cora_threshold_selection_v1_1_amendment",
+  "protocol_sha256": "1ea4266190f1908a98e625a916d3321c0ac6aead67fe717dc033c147bd97f23f",
+  "status": "frozen_pending_explicit_holdout_approval",
+  "git_commit": "e26567fb9a9e478e98fa63e5b74e15b095802341",
+  "main_baseline_git_commit": "2bb032e35efa72c766731d12e8ef20eac3f88b7c",
+  "runner_sha256": "1119b7b351504f135afafe076728fae4bd19556914ea2dd68d05a4638c388991",
+  "archival_source_sha256": {
+    "compare.py": "2c25ef49e2f4f299d71bede92922118c880f27f4e21421fe5246b6371469dbad",
+    "evaluate.py": "2a30904538e09baec3ec2de913dcd20a56ac16ffff9bbd56a110650669194873"
+  },
+  "split": {
+    "dataset_sha256": {
+      "cora.csv": "587c8ce5a1d4c2b4c6db1185f5eed7cda89ce0750edf217f2345c9ac6fb056a1",
+      "cora_gt.csv": "a51bfcd6c2a7cc829177bc38e466516e195def5996c50b81b83b3e0080bbc453",
+      "cora-split.csv": "ed6ee497ee5bf7007493c6b10cd88b4daf320be0bf344d00dea3ed3e53e63fb1"
+    },
+    "development": {
+      "records": 783,
+      "works": 56,
+      "positive_pairs": 11572,
+      "sha256": "a506739f6f88650987a23bb1975d7ec910a0b55961a436ff8dcb885560759cf5"
+    },
+    "held_out": {
+      "records": 512,
+      "works": 56,
+      "positive_pairs": 5612,
+      "sha256": "d264d27a008a3cad60f84cd2348cd8fbcbd250e143a91849c58bf6d431e15eb5"
+    },
+    "work_overlap": 0,
+    "record_overlap": 0,
+    "seed": 42,
+    "partition_hash_serialization": "sorted ASCII record IDs, one per line, including trailing newline"
+  },
+  "seed": 42,
+  "threshold_grid": {
+    "lexical": [
+      0.2,
+      0.225,
+      0.25,
+      0.275,
+      0.3,
+      0.325,
+      0.35,
+      0.375,
+      0.4,
+      0.425,
+      0.45,
+      0.475,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "hybrid_plateau_checked": [
+      0.5,
+      0.55,
+      0.6,
+      0.65
+    ]
+  },
+  "primary_metric": "direct development pairwise F1",
+  "tiebreakers": [
+    "higher precision",
+    "higher threshold"
+  ],
+  "python": "3.11.9",
+  "packages": {
+    "numpy": "2.2.4",
+    "scipy": "1.16.1",
+    "scikit-learn": "1.7.1"
+  },
+  "methods": [
+    {
+      "name": "character_tfidf",
+      "threshold": 0.475,
+      "preprocessing": {
+        "implementation": "archival reproduction/compare.py:88\u201393",
+        "analyzer": "char",
+        "title_normalization": "NFKC, casefold, strip punctuation, collapse whitespace",
+        "ngram_range": [
+          3,
+          5
+        ],
+        "smooth_idf": true,
+        "use_idf": true,
+        "sublinear_tf": false,
+        "norm": "l2",
+        "dtype": "float64",
+        "cosine_rounding_digits": 12,
+        "fit_partition": "development",
+        "fit_order": "ascending record ID"
+      },
+      "development_metrics": {
+        "method": "character_tfidf",
+        "kind": "direct",
+        "threshold": 0.475,
+        "tp": 11118,
+        "fp": 2312,
+        "fn": 454,
+        "precision": 0.8278481012658228,
+        "recall": 0.9607673695126167,
+        "f1": 0.8893688504919607
+      }
+    },
+    {
+      "name": "token_jaccard",
+      "threshold": 0.45,
+      "preprocessing": {
+        "implementation": "archival reproduction/compare.py:78\u201385",
+        "unicode_normalization": "NFKC",
+        "casefold": true,
+        "token_regex": "\\w+",
+        "empty_union_score": 0,
+        "fit_partition": null
+      },
+      "development_metrics": {
+        "method": "token_jaccard",
+        "kind": "direct",
+        "threshold": 0.45,
+        "tp": 11052,
+        "fp": 2306,
+        "fn": 520,
+        "precision": 0.8273693666716574,
+        "recall": 0.9550639474593847,
+        "f1": 0.8866425992779784
+      }
+    },
+    {
+      "name": "affirmative_hybrid",
+      "threshold": 0.65,
+      "preprocessing": {
+        "implementation": "scripts/cora_fuzzy_experiment.py and scripts/madi_fuzzy_grouping.py",
+        "title_normalization": "casefold, strip punctuation, collapse whitespace",
+        "char_ngrams": [
+          3,
+          4,
+          5
+        ],
+        "idf": "1 + ln((n+1)/(df+1))",
+        "tf": "raw count",
+        "norm": "l2",
+        "fit_partition": "development",
+        "fit_order": "ascending record ID",
+        "candidate_cosine_floor": 0.55,
+        "author_bonus": 0.1,
+        "publication_bonus": 0,
+        "requires_affirmative_author_or_publication": true,
+        "first_author_conflict_veto": true,
+        "comparison_tolerance": 1e-12,
+        "doi_projection": "blank",
+        "grouping": "fixed production seed groups plus ranked all-cross-pairs augmentation"
+      },
+      "development_metrics": {
+        "method": "affirmative_hybrid",
+        "kind": "direct",
+        "threshold": 0.65,
+        "tp": 9333,
+        "fp": 2079,
+        "fn": 2239,
+        "precision": 0.8178233438485805,
+        "recall": 0.8065157276183892,
+        "f1": 0.8121301775147929
+      }
+    }
+  ],
+  "held_out_execution": false,
+  "parent_configuration_sha256": "fa450020f516650c5dc9b2182f05eca8a9de3ba3dd34fc58d95e781e89922b05",
+  "development_projection_sha256": "2da862771ced3f903fcb4eda27bae656e847f4259a2262a4760eae30cb51b060"
+}

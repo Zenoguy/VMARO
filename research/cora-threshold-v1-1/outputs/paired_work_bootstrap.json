@@ -1,0 +1,22 @@
+{
+  "character_tfidf": {
+    "lower": 5.608459693439427e-05,
+    "upper": 0.001327716627895279,
+    "median": 0.0005729625202582356,
+    "replicates": 4000,
+    "seed": 20261218,
+    "point_difference": 0.0005867360416250689,
+    "added_tp_at_0_50": 14,
+    "added_fp_at_0_50": 1
+  },
+  "token_jaccard": {
+    "lower": 0.00038191412351983034,
+    "upper": 0.011595635962975956,
+    "median": 0.004886236260632504,
+    "replicates": 4000,
+    "seed": 20261218,
+    "point_difference": 0.005045750234739854,
+    "added_tp_at_0_50": 112,
+    "added_fp_at_0_50": 0
+  }
+}

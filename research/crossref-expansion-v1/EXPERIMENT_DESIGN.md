@@ -1,0 +1,16 @@
+# Proposed paired Crossref replay
+
+The experiment is pending author approval. No prospective VMARO result has been generated.
+
+## Freeze before replay
+
+1. Resolve labels independently, validate work and dependency IDs, and freeze the exact case membership, all scored unordered pairs, withdrawals and unresolved list. Exclude the eight screened-out objects. Preserve original baseline examples in their own report. Verify cross-benchmark overlap again for any additions.
+2. Pin `e26567fb9a9e478e98fa63e5b74e15b095802341`. Produce one offline matcher input per case from the newest frozen metadata snapshots selected at approval. Retain DOI, title, roster, source and type. Use the case record sets for both conditions and retain genuine competing claimants together. Keep provenance for each field. Replay matcher grouping directly. Live search and the app's abstract gate are outside the offline mechanism test.
+3. Keep source provenance. DataCite/arXiv inputs keep their actual source identity. Registry-mixed cases are a dedicated subgroup because Crossref relationship ingestion is specific to CrossRef source records. An apparently relation-free case with a failed endpoint is unresolved and does not establish absence.
+4. Construct the masked input from base fields only and omit `crossref_relation` in every record. The original condition carries its observed `crossref_relation` without enrichment from independent ground truth or DataCite or OpenAlex. Cache or precomputed relation edges, alternate evidence representations and author adjudication notes stay outside both matcher payloads. Assert deep equality after stripping `crossref_relation` from originals, and assert identical record IDs, order, paired labels and source types. Never let actual or predicted links alter the selected panel.
+
+## Score final groups
+
+Record final group assignments, final pair decisions and observed relation-edge diagnostics separately. In the approved pair universe, TP is a merged confirmed positive, FP a merged confirmed negative and FN an unmerged confirmed positive. Precision is TP/(TP+FP) when the denominator is positive. Recall is TP/(TP+FN) when confirmed positives exist. F1 is 2TP/(2TP+FP+FN) when defined. Report counts of any-merge cases and confirmed positive coverage with denominators, and false merge rate over confirmed negative pairs. Unresolved pair decisions are reported as counts outside the labelled metric denominators. An edge to an unfetched endpoint is never counted as a final merge. A multi-claimant abstention can coexist with independently supported positive identities and must be reported on its own case denominator.
+
+Report cutouts by frame, observed relation/registry status, competition, and incomplete metadata. These flags can overlap. Report original versus masked within the same case and estimate differences with the same 4,000 bootstrap draws of distinct dependency blocks, seed 20261218. Preserve work/case multiplicity inside each sampled block. Show exact counts for tiny strata and avoid unstable intervals. The design supports mechanism checks and diagnostic error analysis. A stratified frame with computed quotas and purposive hard controls does not estimate corpus-wide prevalence or precision.
