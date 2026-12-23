@@ -1,0 +1,66 @@
+{
+  "assessments": {
+    "metadata supports match": 40,
+    "unresolved": 50,
+    "suspected nonduplicate": 49,
+    "publisher-confirmed false merge": 3
+  },
+  "breakdown": [
+    {
+      "assessment": "metadata supports match",
+      "production_pair_match": false,
+      "numbered_part_veto": false,
+      "n": 40
+    },
+    {
+      "assessment": "publisher-confirmed false merge",
+      "production_pair_match": false,
+      "numbered_part_veto": true,
+      "n": 3
+    },
+    {
+      "assessment": "suspected nonduplicate",
+      "production_pair_match": false,
+      "numbered_part_veto": false,
+      "n": 49
+    },
+    {
+      "assessment": "unresolved",
+      "production_pair_match": false,
+      "numbered_part_veto": false,
+      "n": 50
+    }
+  ],
+  "confirmed_cases": [
+    {
+      "id": "C47",
+      "left_id": "dblp-41431",
+      "right_id": "dblp-41441",
+      "left_title": "A space-time smooth artificial viscosity method with wavelet noise indicator and shock collision scheme, Part 2: The 2-",
+      "right_title": "A space-time smooth artificial viscosity method with wavelet noise indicator and shock collision scheme, Part 1: The 1-",
+      "assessment": "publisher-confirmed false merge",
+      "production_pair_match": 0,
+      "numbered_part_veto": 1
+    },
+    {
+      "id": "O46",
+      "left_id": "dblp-41431",
+      "right_id": "dblp-41441",
+      "left_title": "A space-time smooth artificial viscosity method with wavelet noise indicator and shock collision scheme, Part 2: The 2-",
+      "right_title": "A space-time smooth artificial viscosity method with wavelet noise indicator and shock collision scheme, Part 1: The 1-",
+      "assessment": "publisher-confirmed false merge",
+      "production_pair_match": 0,
+      "numbered_part_veto": 1
+    },
+    {
+      "id": "O47",
+      "left_id": "dblp-41431",
+      "right_id": "open_alex-38720",
+      "left_title": "A space-time smooth artificial viscosity method with wavelet noise indicator and shock collision scheme, Part 2: The 2-",
+      "right_title": "A space-time smooth artificial viscosity method with wavelet noise indicator and shock collision scheme, Part 1: The 1-D case",
+      "assessment": "publisher-confirmed false merge",
+      "production_pair_match": 0,
+      "numbered_part_veto": 1
+    }
+  ]
+}

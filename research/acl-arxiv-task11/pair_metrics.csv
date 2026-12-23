@@ -1,0 +1,85 @@
+scope,mode,method,protocol,tp,fp,fn,tn,precision,recall,f1,recall_low,recall_high,within_source_fp,output_groups
+original,venue_doi_only,Revised VMARO,direct,23,0,1,600,1.0,0.9583333333333334,0.9787234042553191,0.7975819352134471,0.9926065438344941,0,27
+original,venue_doi_only,Historical VMARO,direct,0,0,24,600,,0.0,0.0,0,0.13797620467497365,0,50
+original,venue_doi_only,DOI only,direct,0,0,24,600,,0.0,0.0,0,0.13797620467497365,0,50
+original,venue_doi_only,Title only,direct,23,0,1,600,1.0,0.9583333333333334,0.9787234042553191,0.7975819352134471,0.9926065438344941,0,27
+original,venue_doi_only,DOI + title/author,direct,23,0,1,600,1.0,0.9583333333333334,0.9787234042553191,0.7975819352134471,0.9926065438344941,0,27
+original,venue_doi_only,Raw intake,direct,0,0,24,600,,0.0,0.0,0,0.13797620467497365,0,50
+original,venue_doi_only,Revised VMARO,pooled,23,0,1,600,1.0,0.9583333333333334,0.9787234042553191,0.7975819352134471,0.9926065438344941,0,27
+original,both_dois,Revised VMARO,direct,0,0,24,600,,0.0,0.0,0,0.13797620467497365,0,50
+original,both_dois,Historical VMARO,direct,0,0,24,600,,0.0,0.0,0,0.13797620467497365,0,50
+original,both_dois,DOI only,direct,0,0,24,600,,0.0,0.0,0,0.13797620467497365,0,50
+original,both_dois,Title only,direct,23,0,1,600,1.0,0.9583333333333334,0.9787234042553191,0.7975819352134471,0.9926065438344941,0,27
+original,both_dois,DOI + title/author,direct,23,0,1,600,1.0,0.9583333333333334,0.9787234042553191,0.7975819352134471,0.9926065438344941,0,27
+original,both_dois,Raw intake,direct,0,0,24,600,,0.0,0.0,0,0.13797620467497365,0,50
+original,both_dois,Revised VMARO,pooled,0,0,24,600,,0.0,0.0,0,0.13797620467497365,0,50
+expanded,venue_doi_only,Revised VMARO,direct,24,0,1,875,1.0,0.96,0.9795918367346939,0.8045593626380687,0.9929037664980125,0,37
+expanded,venue_doi_only,Historical VMARO,direct,0,0,25,875,,0.0,0.0,0,0.13319225093904213,0,61
+expanded,venue_doi_only,DOI only,direct,0,0,25,875,,0.0,0.0,0,0.13319225093904213,0,61
+expanded,venue_doi_only,Title only,direct,25,0,0,875,1.0,1.0,1.0,0.8668077490609579,1,0,36
+expanded,venue_doi_only,DOI + title/author,direct,24,0,1,875,1.0,0.96,0.9795918367346939,0.8045593626380687,0.9929037664980125,0,37
+expanded,venue_doi_only,Raw intake,direct,0,0,25,875,,0.0,0.0,0,0.13319225093904213,0,61
+expanded,venue_doi_only,Revised VMARO,pooled,24,0,1,875,1.0,0.96,0.9795918367346939,0.8045593626380687,0.9929037664980125,0,37
+expanded,both_dois,Revised VMARO,direct,0,0,25,875,,0.0,0.0,0,0.13319225093904213,0,61
+expanded,both_dois,Historical VMARO,direct,0,0,25,875,,0.0,0.0,0,0.13319225093904213,0,61
+expanded,both_dois,DOI only,direct,0,0,25,875,,0.0,0.0,0,0.13319225093904213,0,61
+expanded,both_dois,Title only,direct,25,0,0,875,1.0,1.0,1.0,0.8668077490609579,1,0,36
+expanded,both_dois,DOI + title/author,direct,24,0,1,875,1.0,0.96,0.9795918367346939,0.8045593626380687,0.9929037664980125,0,37
+expanded,both_dois,Raw intake,direct,0,0,25,875,,0.0,0.0,0,0.13319225093904213,0,61
+expanded,both_dois,Revised VMARO,pooled,0,0,25,875,,0.0,0.0,0,0.13319225093904213,0,61
+combined,venue_doi_only,Revised VMARO,direct,47,0,2,2989,1.0,0.9591836734693877,0.9791666666666666,0.862869676939203,0.9887343666338138,0,64
+combined,venue_doi_only,Historical VMARO,direct,0,0,49,2989,,0.0,0.0,0,0.07269781922049266,0,111
+combined,venue_doi_only,DOI only,direct,0,0,49,2989,,0.0,0.0,0,0.07269781922049266,0,111
+combined,venue_doi_only,Title only,direct,48,0,1,2989,1.0,0.9795918367346939,0.9896907216494846,0.8930647847660875,0.9963883274101746,0,63
+combined,venue_doi_only,DOI + title/author,direct,47,0,2,2989,1.0,0.9591836734693877,0.9791666666666666,0.862869676939203,0.9887343666338138,0,64
+combined,venue_doi_only,Raw intake,direct,0,0,49,2989,,0.0,0.0,0,0.07269781922049266,0,111
+combined,venue_doi_only,Revised VMARO,pooled,47,0,2,2989,1.0,0.9591836734693877,0.9791666666666666,0.862869676939203,0.9887343666338138,0,64
+combined,both_dois,Revised VMARO,direct,0,0,49,2989,,0.0,0.0,0,0.07269781922049266,0,111
+combined,both_dois,Historical VMARO,direct,0,0,49,2989,,0.0,0.0,0,0.07269781922049266,0,111
+combined,both_dois,DOI only,direct,0,0,49,2989,,0.0,0.0,0,0.07269781922049266,0,111
+combined,both_dois,Title only,direct,48,0,1,2989,1.0,0.9795918367346939,0.9896907216494846,0.8930647847660875,0.9963883274101746,0,63
+combined,both_dois,DOI + title/author,direct,47,0,2,2989,1.0,0.9591836734693877,0.9791666666666666,0.862869676939203,0.9887343666338138,0,64
+combined,both_dois,Raw intake,direct,0,0,49,2989,,0.0,0.0,0,0.07269781922049266,0,111
+combined,both_dois,Revised VMARO,pooled,0,0,49,2989,,0.0,0.0,0,0.07269781922049266,0,111
+2023.acl-long,venue_doi_only,Revised VMARO,direct,11,0,0,143,1.0,1.0,1.0,0.7411670330319788,1,0,14
+2023.acl-long,venue_doi_only,Historical VMARO,direct,0,0,11,143,,0.0,0.0,0,0.25883296696802116,0,25
+2023.acl-long,venue_doi_only,DOI only,direct,0,0,11,143,,0.0,0.0,0,0.25883296696802116,0,25
+2023.acl-long,venue_doi_only,Title only,direct,11,0,0,143,1.0,1.0,1.0,0.7411670330319788,1,0,14
+2023.acl-long,venue_doi_only,DOI + title/author,direct,11,0,0,143,1.0,1.0,1.0,0.7411670330319788,1,0,14
+2023.acl-long,venue_doi_only,Raw intake,direct,0,0,11,143,,0.0,0.0,0,0.25883296696802116,0,25
+2023.acl-long,venue_doi_only,Revised VMARO,pooled,11,0,0,143,1.0,1.0,1.0,0.7411670330319788,1,0,14
+2023.acl-long,both_dois,Revised VMARO,direct,0,0,11,143,,0.0,0.0,0,0.25883296696802116,0,25
+2023.acl-long,both_dois,Historical VMARO,direct,0,0,11,143,,0.0,0.0,0,0.25883296696802116,0,25
+2023.acl-long,both_dois,DOI only,direct,0,0,11,143,,0.0,0.0,0,0.25883296696802116,0,25
+2023.acl-long,both_dois,Title only,direct,11,0,0,143,1.0,1.0,1.0,0.7411670330319788,1,0,14
+2023.acl-long,both_dois,DOI + title/author,direct,11,0,0,143,1.0,1.0,1.0,0.7411670330319788,1,0,14
+2023.acl-long,both_dois,Raw intake,direct,0,0,11,143,,0.0,0.0,0,0.25883296696802116,0,25
+2023.acl-long,both_dois,Revised VMARO,pooled,0,0,11,143,,0.0,0.0,0,0.25883296696802116,0,25
+2024.emnlp-main,venue_doi_only,Revised VMARO,direct,7,0,1,88,1.0,0.875,0.9333333333333333,0.5291118177871563,0.9775825085499423,0,13
+2024.emnlp-main,venue_doi_only,Historical VMARO,direct,0,0,8,88,,0.0,0.0,0,0.3244075648838681,0,20
+2024.emnlp-main,venue_doi_only,DOI only,direct,0,0,8,88,,0.0,0.0,0,0.3244075648838681,0,20
+2024.emnlp-main,venue_doi_only,Title only,direct,8,0,0,88,1.0,1.0,1.0,0.6755924351161318,1,0,12
+2024.emnlp-main,venue_doi_only,DOI + title/author,direct,7,0,1,88,1.0,0.875,0.9333333333333333,0.5291118177871563,0.9775825085499423,0,13
+2024.emnlp-main,venue_doi_only,Raw intake,direct,0,0,8,88,,0.0,0.0,0,0.3244075648838681,0,20
+2024.emnlp-main,venue_doi_only,Revised VMARO,pooled,7,0,1,88,1.0,0.875,0.9333333333333333,0.5291118177871563,0.9775825085499423,0,13
+2024.emnlp-main,both_dois,Revised VMARO,direct,0,0,8,88,,0.0,0.0,0,0.3244075648838681,0,20
+2024.emnlp-main,both_dois,Historical VMARO,direct,0,0,8,88,,0.0,0.0,0,0.3244075648838681,0,20
+2024.emnlp-main,both_dois,DOI only,direct,0,0,8,88,,0.0,0.0,0,0.3244075648838681,0,20
+2024.emnlp-main,both_dois,Title only,direct,8,0,0,88,1.0,1.0,1.0,0.6755924351161318,1,0,12
+2024.emnlp-main,both_dois,DOI + title/author,direct,7,0,1,88,1.0,0.875,0.9333333333333333,0.5291118177871563,0.9775825085499423,0,13
+2024.emnlp-main,both_dois,Raw intake,direct,0,0,8,88,,0.0,0.0,0,0.3244075648838681,0,20
+2024.emnlp-main,both_dois,Revised VMARO,pooled,0,0,8,88,,0.0,0.0,0,0.3244075648838681,0,20
+2024.naacl-long,venue_doi_only,Revised VMARO,direct,6,0,0,54,1.0,1.0,1.0,0.6096657120978477,1,0,10
+2024.naacl-long,venue_doi_only,Historical VMARO,direct,0,0,6,54,,0.0,0.0,0,0.39033428790215224,0,16
+2024.naacl-long,venue_doi_only,DOI only,direct,0,0,6,54,,0.0,0.0,0,0.39033428790215224,0,16
+2024.naacl-long,venue_doi_only,Title only,direct,6,0,0,54,1.0,1.0,1.0,0.6096657120978477,1,0,10
+2024.naacl-long,venue_doi_only,DOI + title/author,direct,6,0,0,54,1.0,1.0,1.0,0.6096657120978477,1,0,10
+2024.naacl-long,venue_doi_only,Raw intake,direct,0,0,6,54,,0.0,0.0,0,0.39033428790215224,0,16
+2024.naacl-long,venue_doi_only,Revised VMARO,pooled,6,0,0,54,1.0,1.0,1.0,0.6096657120978477,1,0,10
+2024.naacl-long,both_dois,Revised VMARO,direct,0,0,6,54,,0.0,0.0,0,0.39033428790215224,0,16
+2024.naacl-long,both_dois,Historical VMARO,direct,0,0,6,54,,0.0,0.0,0,0.39033428790215224,0,16
+2024.naacl-long,both_dois,DOI only,direct,0,0,6,54,,0.0,0.0,0,0.39033428790215224,0,16
+2024.naacl-long,both_dois,Title only,direct,6,0,0,54,1.0,1.0,1.0,0.6096657120978477,1,0,10
+2024.naacl-long,both_dois,DOI + title/author,direct,6,0,0,54,1.0,1.0,1.0,0.6096657120978477,1,0,10
+2024.naacl-long,both_dois,Raw intake,direct,0,0,6,54,,0.0,0.0,0,0.39033428790215224,0,16
+2024.naacl-long,both_dois,Revised VMARO,pooled,0,0,6,54,,0.0,0.0,0,0.39033428790215224,0,16

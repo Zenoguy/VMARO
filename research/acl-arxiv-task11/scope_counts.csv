@@ -1,0 +1,7 @@
+scope,records,works,positives,cross_source_pairs,negatives
+original,50,26,24,624,600
+expanded,61,36,25,900,875
+combined,111,62,49,3038,2989
+2023.acl-long,25,14,11,154,143
+2024.emnlp-main,20,12,8,96,88
+2024.naacl-long,16,10,6,60,54

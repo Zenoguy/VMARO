@@ -1,0 +1,22 @@
+{
+  "status": "APPROVED",
+  "author_approval_record": "author_approval_record.json",
+  "expanded_sha256": "5debf4cd75d1e4c9383f8144421cba2b223662e319419700b182854267e57465",
+  "original_sha256": "e67f9bb500e337346976e8cc760f0180a29f0db5acd444a21543b4d3182cccf1",
+  "ledger_sha256": "cbf4020d529ee63633e8d744fd35e15e7f7b417bdb97f52df18b75d440f0a33f",
+  "excluded_candidates": 12,
+  "expanded_works": 36,
+  "expanded_records": 61,
+  "original_works": 26,
+  "original_records": 50,
+  "combined_works": 62,
+  "combined_records": 111,
+  "highest_cross_work_title_screen": {
+    "left": "acl:2025.naacl-long.2",
+    "right": "acl:2025.naacl-long.4",
+    "left_work": "2025.naacl-long.2",
+    "right_work": "2025.naacl-long.4",
+    "cross_cohort": 0,
+    "title_similarity": 0.654545
+  }
+}

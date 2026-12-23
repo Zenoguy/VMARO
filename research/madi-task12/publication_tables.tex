@@ -1,0 +1,61 @@
+% Requires booktabs. All counts refer to replay instances except the unique-pair row.
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Replay & Supported & Suspected & Unresolved & Confirmed false & Total \\
+\midrule
+Crossref & 19 & 14 & 27 & 1 & 61 \\
+OpenAlex & 21 & 35 & 23 & 2 & 81 \\
+Pooled & 40 & 49 & 50 & 3 & 142 \\
+Unique pairs & 40 & 47 & 50 & 2 & 139 \\
+\bottomrule
+\end{tabular}
+\caption{Audit reconciliation. Supported and suspected are evidence triage categories and unresolved links have uncertain identity.}
+\label{tab:madi-audit}
+\end{table*}
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{llrrrrrr}
+\toprule
+Replay & Method & TP & FP & FN & Recall & F1 & Unlabelled \\
+\midrule
+Crossref & Current grouped & 1025 & 0 & 641 & 61.52\% & 76.18\% & 104 \\
+Crossref & Hard-veto direct & 1410 & 0 & 256 & 84.63\% & 91.68\% & 180 \\
+Crossref & Hard-veto grouped & 1410 & 0 & 256 & 84.63\% & 91.68\% & 177 \\
+Crossref & Affirmative grouped & 1377 & 0 & 289 & 82.65\% & 90.50\% & 165 \\
+Crossref & Numbered-part ablation & 1377 & 0 & 289 & 82.65\% & 90.50\% & 164 \\
+OpenAlex & Current grouped & 1060 & 0 & 606 & 63.63\% & 77.77\% & 125 \\
+OpenAlex & Hard-veto direct & 1409 & 0 & 257 & 84.57\% & 91.64\% & 223 \\
+OpenAlex & Hard-veto grouped & 1408 & 0 & 258 & 84.51\% & 91.61\% & 215 \\
+OpenAlex & Affirmative grouped & 1385 & 0 & 281 & 83.13\% & 90.79\% & 206 \\
+OpenAlex & Numbered-part ablation & 1385 & 0 & 281 & 83.13\% & 90.79\% & 204 \\
+Pooled & Current grouped & 2085 & 0 & 1247 & 62.58\% & 76.98\% & 229 \\
+Pooled & Hard-veto direct & 2819 & 0 & 513 & 84.60\% & 91.66\% & 403 \\
+Pooled & Hard-veto grouped & 2818 & 0 & 514 & 84.57\% & 91.64\% & 392 \\
+Pooled & Affirmative grouped & 2762 & 0 & 570 & 82.89\% & 90.65\% & 371 \\
+Pooled & Numbered-part ablation & 2762 & 0 & 570 & 82.89\% & 90.65\% & 368 \\
+\bottomrule
+\end{tabular}
+\caption{Performance on supplied labelled pairs and number of emitted pairs outside the supplied labels. All labelled precisions equal 1; this does not establish all-predictions precision.}
+\label{tab:madi-labelled}
+\end{table*}
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Method & Labelled TP & Unlabelled & Known false outside & Precision bounds \\
+\midrule
+Current grouped & 2085 & 229 & 0 & 90.10\%--100.00\% \\
+Hard-veto direct & 2819 & 403 & 3 & 87.49\%--99.91\% \\
+Hard-veto grouped & 2818 & 392 & 3 & 87.79\%--99.91\% \\
+Affirmative grouped & 2762 & 371 & 3 & 88.16\%--99.90\% \\
+Numbered-part ablation & 2762 & 368 & 0 & 88.24\%--100.00\% \\
+\bottomrule
+\end{tabular}
+\caption{Logical bounds on precision over emitted replay instances conditional on supplied labels and archived confirmed false cases. These are identification bounds, not confidence intervals.}
+\label{tab:madi-bounds}
+\end{table*}

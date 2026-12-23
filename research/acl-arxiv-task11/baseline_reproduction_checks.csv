@@ -1,0 +1,13 @@
+mode,metric,archived,fresh
+venue_doi_only,tp,23,23
+venue_doi_only,fp,0,0
+venue_doi_only,fn,1,1
+venue_doi_only,cap 5 mean distinct,4.991,4.991
+venue_doi_only,cap 10 mean distinct,9.957,9.957
+venue_doi_only,cap 20 mean distinct,19.753,19.753
+both_dois,tp,0,0
+both_dois,fp,0,0
+both_dois,fn,24,24
+both_dois,cap 5 mean distinct,4.808,4.808
+both_dois,cap 10 mean distinct,9.137,9.137
+both_dois,cap 20 mean distinct,16.299,16.299

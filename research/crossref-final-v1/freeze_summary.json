@@ -1,0 +1,35 @@
+{
+  "all_categories": {
+    "ancillary_negative": 10,
+    "archival_retrospective": 6,
+    "ordinary_negative": 8,
+    "screened_out": 8,
+    "unresolved": 3,
+    "version_positive": 46
+  },
+  "authority": {
+    "Round 1 independent evidence (first pass)": 20,
+    "Round 1 supervisor": 17,
+    "Round 2 single reviewer": 27
+  },
+  "bootstrap_draws": 4000,
+  "bootstrap_seed": 20261218,
+  "cases": 53,
+  "cross_round_doi_overlap": 0,
+  "dependency_blocks": 42,
+  "historical_reserved_doi_count": 18,
+  "ledger_rows": 81,
+  "main_commit": "2bb032e35efa72c766731d12e8ef20eac3f88b7c",
+  "ordinary_negative_blocks": 6,
+  "pinned_matcher_commit": "e26567fb9a9e478e98fa63e5b74e15b095802341",
+  "positive_works": 43,
+  "records": 104,
+  "scored_categories": {
+    "ancillary_negative": 6,
+    "archival_retrospective": 4,
+    "ordinary_negative": 8,
+    "version_positive": 46
+  },
+  "scored_pairs": 64,
+  "unique_pairs": true
+}

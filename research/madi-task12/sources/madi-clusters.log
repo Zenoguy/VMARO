@@ -1,0 +1,35 @@
+INDEPENDENT crossref current TP/FP/FN 1025 0 641 groups 10305 multi 1129 split positive components 641 positive components 1666
+INDEPENDENT crossref hard-veto TP/FP/FN 1410 0 256 groups 9852 multi 1578 split positive components 256 positive components 1666
+INDEPENDENT crossref affirmative TP/FP/FN 1377 0 289 groups 9896 multi 1535 split positive components 289 positive components 1666
+INDEPENDENT crossref numbered-part TP/FP/FN 1377 0 289 groups 9897 multi 1534 split positive components 289 positive components 1666
+crossref records 11434 labelled pairs 6666 fuzzy candidates 2226 soft-pass conflict pairs 174
+current grouped TP FP FN 1025 0 641 P R F1 1.0 0.6152460984393757 0.7617985878855444 unlabelled predictions 104
+hard-veto direct TP FP FN 1410 0 256 P R F1 1.0 0.8463385354141657 0.9167750325097529 unlabelled predictions 180
+hard-veto hybrid grouped TP FP FN 1410 0 256 P R F1 1.0 0.8463385354141657 0.9167750325097529 unlabelled predictions 177
+new grouped labelled matches 385 new grouped labelled disagreements 0
+affirmative evidence hybrid grouped TP FP FN 1377 0 289 P R F1 1.0 0.826530612244898 0.9050279329608939 unlabelled predictions 165
+affirmative new labelled matches 352 affirmative new labelled disagreements 0 affirmative new unlabelled links 61 prior new unlabelled links 73 publication-only gated edges 0 publication-only new grouped links 0
+affirmative hybrid with numbered-part veto TP FP FN 1377 0 289 P R F1 1.0 0.826530612244898 0.9050279329608939 unlabelled predictions 164
+part veto removed labelled matches 0 removed unlabelled links 1
+new unlabelled example dblp-00819 crossref-05843 Event Detection via Gated Multilingual Attention Mechanism. | Event Detection via Gated Multilingual Attention Mechanism | (['Jian Liu 0032', 'Yubo Chen 0001'], ['Jian Liu', ' Yubo Chen'])
+new unlabelled example dblp-02772 crossref-26985 The Tesserae Project: Large-Scale, Longitudinal,  | The Tesserae Project | (['Stephen M. Mattingly', 'Julie M. Gregg'], ['Stephen M. Mattingly', ' Julie M. Gregg'])
+new unlabelled example dblp-04614 crossref-15322 Yet Another Text Captcha Solver: A Generative Adversarial Network Based Approach. | Yet Another Text Captcha Solver | (['Guixin Ye', 'Zhanyong Tang'], ['Guixin Ye', ' Zhanyong Tang'])
+
+INDEPENDENT open_alex current TP/FP/FN 1060 0 606 groups 10273 multi 1183 split positive components 606 positive components 1666
+INDEPENDENT open_alex hard-veto TP/FP/FN 1408 0 258 groups 9843 multi 1606 split positive components 258 positive components 1666
+INDEPENDENT open_alex affirmative TP/FP/FN 1385 0 281 groups 9875 multi 1574 split positive components 281 positive components 1666
+INDEPENDENT open_alex numbered-part TP/FP/FN 1385 0 281 groups 9876 multi 1574 split positive components 281 positive components 1666
+open_alex records 11457 labelled pairs 6666 fuzzy candidates 2437 soft-pass conflict pairs 259
+current grouped TP FP FN 1060 0 606 P R F1 1.0 0.6362545018007203 0.7776962582538518 unlabelled predictions 125
+hard-veto direct TP FP FN 1409 0 257 P R F1 1.0 0.8457382953181273 0.9164227642276422 unlabelled predictions 223
+hard-veto hybrid grouped TP FP FN 1408 0 258 P R F1 1.0 0.8451380552220888 0.9160702667534157 unlabelled predictions 215
+new grouped labelled matches 348 new grouped labelled disagreements 0
+affirmative evidence hybrid grouped TP FP FN 1385 0 281 P R F1 1.0 0.8313325330132053 0.9078990494919699 unlabelled predictions 206
+affirmative new labelled matches 325 affirmative new labelled disagreements 0 affirmative new unlabelled links 81 prior new unlabelled links 90 publication-only gated edges 0 publication-only new grouped links 0
+affirmative hybrid with numbered-part veto TP FP FN 1385 0 281 P R F1 1.0 0.8313325330132053 0.9078990494919699 unlabelled predictions 204
+part veto removed labelled matches 0 removed unlabelled links 2
+known questionable pair prior/gated True False adapted signals (False, False, True)
+new unlabelled example dblp-01853 open_alex-03503 "Stop. I See a Conflict Happening.": A Robot Mediator for Young Children's Interpersonal Conflict Resolution. | "Stop. I See a Conflict Happening." | (['Solace Shen', 'Petr Slovák'], ['Solace Shen', 'Petr Slovák'])
+new unlabelled example dblp-02361 open_alex-19833 Situation-dependent combination of long-term and session-based preferences in group recommendations: an experimental analysis. | Situation-dependent combination of long-term and session-based preferences in group recommendations | (['Thuy Ngoc Nguyen 0001', 'Francesco Ricci 0001'], ['Thuy Ngoc Nguyen', 'Francesco Ricci⋆'])
+new unlabelled example dblp-02908 open_alex-60155 HCI at End of Life  Beyond. | HCI at End of Life &amp; Beyond | (['Jayne Wallace', 'Will Odom'], ['Jayne Wallace', 'Will Odom'])
+

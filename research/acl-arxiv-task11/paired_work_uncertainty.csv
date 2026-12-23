@@ -1,0 +1,7 @@
+scope,positive_works,missing_only_success,distinct_only_success,paired_recall_difference,bootstrap_low,bootstrap_high,exact_paired_sign_p
+original,24,23,0,0.9583333333333334,0.875,1.0,2.384185791015625e-07
+expanded,25,24,0,0.96,0.88,1.0,1.1920928955078125e-07
+combined,49,47,0,0.9591836734693877,0.8979591836734694,1.0,1.4210854715202004e-14
+2023.acl-long,11,11,0,1.0,1.0,1.0,0.0009765625
+2024.emnlp-main,8,7,0,0.875,0.625,1.0,0.015625
+2024.naacl-long,6,6,0,1.0,1.0,1.0,0.03125

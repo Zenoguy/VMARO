@@ -1,0 +1,39 @@
+scope,condition,dependency_blocks,pairs,positives,negatives,tp,fp,fn,tn,precision,recall,f1,false_merge_rate,false_merges
+primary_version_pairs_and_ordinary_negatives,A,34,54,46,8,23,0,23,8,1.0,0.5,0.6666666666666666,0.0,0
+primary_version_pairs_and_ordinary_negatives,B,34,54,46,8,0,0,46,8,,0.0,0.0,0.0,0
+all_eligible_comparisons,A,42,64,50,14,25,1,25,13,0.9615384615384616,0.5,0.6578947368421053,0.07142857142857142,1
+all_eligible_comparisons,B,42,64,50,14,0,0,50,14,,0.0,0.0,0.0,0
+supervisor_and_round2_only,A,22,34,30,4,15,0,15,4,1.0,0.5,0.6666666666666666,0.0,0
+supervisor_and_round2_only,B,22,34,30,4,0,0,30,4,,0.0,0.0,0.0,0
+round1_first_pass_only,A,13,20,16,4,8,0,8,4,1.0,0.5,0.6666666666666666,0.0,0
+round1_first_pass_only,B,13,20,16,4,0,0,16,4,,0.0,0.0,0.0,0
+round1_supervisor_only,A,7,9,9,0,5,0,4,0,1.0,0.5555555555555556,0.7142857142857143,,0
+round1_supervisor_only,B,7,9,9,0,0,0,9,0,,0.0,0.0,,0
+round2_single_reviewer_only,A,15,25,21,4,10,0,11,4,1.0,0.47619047619047616,0.6451612903225806,0.0,0
+round2_single_reviewer_only,B,15,25,21,4,0,0,21,4,,0.0,0.0,0.0,0
+category:ancillary_negative,A,4,6,0,6,0,1,0,5,0.0,,0.0,0.16666666666666666,1
+category:ancillary_negative,B,4,6,0,6,0,0,0,6,,,,0.0,0
+category:archival_retrospective,A,4,4,4,0,2,0,2,0,1.0,0.5,0.6666666666666666,,0
+category:archival_retrospective,B,4,4,4,0,0,0,4,0,,0.0,0.0,,0
+category:ordinary_negative,A,6,8,0,8,0,0,0,8,,,,0.0,0
+category:ordinary_negative,B,6,8,0,8,0,0,0,8,,,,0.0,0
+category:version_positive,A,34,46,46,0,23,0,23,0,1.0,0.5,0.6666666666666666,,0
+category:version_positive,B,34,46,46,0,0,0,46,0,,0.0,0.0,,0
+observed_relation_stratum:direct Crossref edge,A,36,45,39,6,25,1,14,5,0.9615384615384616,0.6410256410256411,0.7692307692307693,0.16666666666666666,1
+observed_relation_stratum:direct Crossref edge,B,36,45,39,6,0,0,39,6,,0.0,0.0,0.0,0
+observed_relation_stratum:mixed registry,A,6,18,11,7,0,0,11,7,,0.0,0.0,0.0,0
+observed_relation_stratum:mixed registry,B,6,18,11,7,0,0,11,7,,0.0,0.0,0.0,0
+observed_relation_stratum:no direct Crossref edge,A,1,1,0,1,0,0,0,1,,,,0.0,0
+observed_relation_stratum:no direct Crossref edge,B,1,1,0,1,0,0,0,1,,,,0.0,0
+registry_stratum:Crossref only,A,35,45,38,7,24,1,14,6,0.96,0.631578947368421,0.7619047619047619,0.14285714285714285,1
+registry_stratum:Crossref only,B,35,45,38,7,0,0,38,7,,0.0,0.0,0.0,0
+registry_stratum:mixed registry,A,7,19,12,7,1,0,11,7,1.0,0.08333333333333333,0.15384615384615385,0.0,0
+registry_stratum:mixed registry,B,7,19,12,7,0,0,12,7,,0.0,0.0,0.0,0
+incomplete_metadata:False,A,41,63,49,14,24,1,25,13,0.96,0.4897959183673469,0.6486486486486487,0.07142857142857142,1
+incomplete_metadata:False,B,41,63,49,14,0,0,49,14,,0.0,0.0,0.0,0
+incomplete_metadata:True,A,1,1,1,0,1,0,0,0,1.0,1.0,1.0,,0
+incomplete_metadata:True,B,1,1,1,0,0,0,1,0,,0.0,0.0,,0
+baseline_conflicting_incident_edge:False,A,32,45,36,9,25,1,11,8,0.9615384615384616,0.6944444444444444,0.8064516129032258,0.1111111111111111,1
+baseline_conflicting_incident_edge:False,B,32,45,36,9,0,0,36,9,,0.0,0.0,0.0,0
+baseline_conflicting_incident_edge:True,A,10,19,14,5,0,0,14,5,,0.0,0.0,0.0,0
+baseline_conflicting_incident_edge:True,B,10,19,14,5,0,0,14,5,,0.0,0.0,0.0,0

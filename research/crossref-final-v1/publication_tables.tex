@@ -1,0 +1,46 @@
+% Requires booktabs.
+\begin{table}[t]
+\centering
+\caption{Paired group-induced results on the primary and diagnostic Crossref panels. Condition A retains deposited Crossref relations; B masks them. Undefined precision is denoted by a dash.}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Scope & Cond. & TP & FP & FN & TN & Precision & Recall & F1 \\
+\midrule
+Primary & A & 23 & 0 & 23 & 8 & 1.000 & 0.500 & 0.667 \\
+Primary & B & 0 & 0 & 46 & 8 & -- & 0.000 & 0.000 \\
+Supervisor + Round 2 & A & 15 & 0 & 15 & 4 & 1.000 & 0.500 & 0.667 \\
+Supervisor + Round 2 & B & 0 & 0 & 30 & 4 & -- & 0.000 & 0.000 \\
+All eligible & A & 25 & 1 & 25 & 13 & 0.962 & 0.500 & 0.658 \\
+All eligible & B & 0 & 0 & 50 & 14 & -- & 0.000 & 0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Scope-specific pair counts. TP and FN apply to same-work pairs. TN and FP apply to negative controls.}
+\begin{tabular}{lrrrrr}
+\toprule
+Scope & Pairs & A correct & A errors & B correct & B errors \\
+\midrule
+Version positives & 46 & 23 & 23 & 0 & 46 \\
+Ordinary hard negatives & 8 & 8 & 0 & 8 & 0 \\
+Archival/retrospective & 4 & 2 & 2 & 0 & 4 \\
+Ancillary negatives & 6 & 5 & 1 & 6 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Paired original-minus-masked score differences and 95\% percentile intervals from 4,000 dependency-block bootstrap draws.}
+\begin{tabular}{lrrr}
+\toprule
+Scope & Blocks & $\Delta$ Recall & $\Delta$ F1 \\
+\midrule
+Primary & 34 & 0.500 [0.333, 0.700] & 0.667 [0.500, 0.824] \\
+Supervisor + Round 2 & 22 & 0.500 [0.303, 0.760] & 0.667 [0.465, 0.864] \\
+All eligible & 42 & 0.500 [0.339, 0.683] & 0.658 [0.500, 0.800] \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,65 @@
+candidate_id,round,case_id,preprint_doi,publication_doi,original_decision,authority,category,status,exclusion_reason,chronology_flag,work_a,work_b,dependency_block,registry_stratum
+A05,1,R1:A05,10.21203/rs.3.rs-2893081/v1,10.1007/s00723-023-01553-8,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W004,W004,K004,Crossref only
+A06,1,R1:A06,10.21203/rs.3.rs-812081/v1,10.1186/s12870-021-03416-5,Confirmed same work,Round 1 supervisor,version_positive,scored,,,W020,W020,K017,Crossref only
+A07,1,R1:A07,10.21203/rs.3.rs-299619/v1,10.1016/j.jbc.2021.101456,Confirmed same work,Round 1 supervisor,version_positive,scored,,,W007,W007,K007,Crossref only
+A08,1,R1:A08,10.21203/rs.3.rs-35995/v1,10.1016/j.ecoenv.2021.111946,Confirmed same work,Round 1 supervisor,version_positive,scored,,,W006,W006,K006,Crossref only
+A09,1,R1:A09,10.20944/preprints202305.2059.v1,10.3390/ijerph20126086,Confirmed same work,Round 1 supervisor,version_positive,scored,,,W029,W029,K024,Crossref only
+A10,1,R1:A10,10.20944/preprints202112.0254.v1,10.3390/polym14020252,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W027,W027,K022,Crossref only
+A11,1,R1:A11,10.20944/preprints202309.0476.v1,10.3390/en16217433,Confirmed same work,Round 1 supervisor,version_positive,scored,,,W030,W030,K025,Crossref only
+A12,1,R1:A12,10.20944/preprints202011.0037.v1,10.3390/en14206561,Confirmed same work,Round 1 supervisor,version_positive,scored,,,W026,W026,K021,Crossref only
+A13,1,R1:A13,10.2196/preprints.24887,10.2196/24887,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W033,W033,K028,Crossref only
+A14,1,R1:A14,10.2196/preprints.27248,10.2196/27248,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W011,W011,K011,Crossref only
+A15,1,R1:A15,10.2196/preprints.34674,10.2196/34674,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W034,W034,K029,Crossref only
+A16,1,R1:A16,10.2196/preprints.64893,10.2196/64893,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W035,W035,K030,Crossref only
+A17,1,R1:A17,10.5194/gmd-2021-377,10.5194/gmd-15-4689-2022,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W053,W053,K041,Crossref only
+A18,1,R1:A18,10.5194/egusphere-2023-613,10.5194/amt-16-5249-2023,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W049,W049,K037,Crossref only
+A19,1,R1:A19,10.5194/mr-2019-3,10.5194/mr-1-1-2020,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W046,W046,K035,Crossref only
+A20,1,R1:A20,10.5194/hgss-2023-14,10.5194/hgss-15-27-2024,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W054,W054,K042,Crossref only
+A25,1,R1:A25,10.2337/figshare.16556424.v3,10.2337/db21-0193,Confirmed different works,Round 1 supervisor,ancillary_negative,scored,,,W041,W036,K031,Crossref only
+A26,1,R1:A26,10.2337/figshare.17493584.v1,10.2337/dc21-0601,Confirmed different works,Round 1 supervisor,ancillary_negative,scored,,,W042,W038,K033,Crossref only
+A27,1,R1:A27,10.2337/figshare.27068230,10.2337/ds24-0025,Confirmed different works,Round 1 supervisor,ancillary_negative,scored,,,W043,W039,K034,Crossref only
+A28,1,R1:A28,10.2337/figshare.27901659.v2,10.2337/db24-0641,Confirmed different works,Round 1 supervisor,ancillary_negative,scored,,,W045,W037,K032,Crossref only
+A32,1,R1:A32,10.32920/28053881.v1,10.1007/978-3-031-17211-3_3,Confirmed same work,Round 1 supervisor,archival_retrospective,scored,,repository/chronology stratum,W002,W002,K002,Crossref only
+C-A07-1,1,R1:A07,10.21203/rs.3.rs-299619/v2,10.1016/j.jbc.2021.101456,Confirmed same work,Round 1 supervisor,version_positive,scored,,,W007,W007,K007,Crossref only
+C-A07-2,1,R1:A07,10.21203/rs.3.rs-299619/v3,10.1016/j.jbc.2021.101456,Confirmed same work,Round 1 supervisor,version_positive,scored,,revision after Epub,W007,W007,K007,Crossref only
+C-A14-1,1,R1:A14,10.1101/2020.04.07.20055756,10.2196/27248,Confirmed same work,Round 1 supervisor,version_positive,scored,,,W011,W011,K011,Crossref only
+C-A19-1,1,R1:A19,10.26434/chemrxiv.9643154.v1,10.5194/mr-1-1-2020,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W046,W046,K035,Crossref only
+C-A25-2,1,R1:A25,10.2337/figshare.16556424.v2,10.2337/db21-0193,Confirmed different works,Round 1 supervisor,ancillary_negative,scored,,,W040,W036,K031,Crossref only
+C-A28-2,1,R1:A28,10.2337/figshare.27901659.v1,10.2337/db24-0641,Confirmed different works,Round 1 supervisor,ancillary_negative,scored,,,W044,W037,K032,Crossref only
+C-A30-1,1,R1:A30,10.32920/27948165.v1,10.1111/nhs.12197,Confirmed same work,Round 1 supervisor,archival_retrospective,scored,,repository/chronology stratum,W018,W018,K015,Crossref only
+B01,1,R1:B01,10.48550/arxiv.1810.04805,10.18653/v1/n19-1423,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W025,W025,K020,mixed registry
+B02,1,R1:B02,10.48550/arxiv.1512.03385,10.1109/cvpr.2016.90,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W015,W015,K003,mixed registry
+B03,1,R1:B03,10.48550/arxiv.1603.05027,10.1007/978-3-319-46493-0_38,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W003,W003,K003,mixed registry
+B04,1,R1:B04,10.48550/arxiv.1504.08083,10.1109/iccv.2015.169,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W016,W016,K014,mixed registry
+B05,1,R1:B05,10.48550/arxiv.1506.01497,10.1109/tpami.2016.2577031,Confirmed same work,Round 1 independent evidence (first pass),version_positive,scored,,,W017,W017,K014,mixed registry
+D01,1,R1:D-residual,10.48550/arxiv.1512.03385,10.1007/978-3-319-46493-0_38,Confirmed different works,Round 1 independent evidence (first pass),ordinary_negative,scored,,,W015,W003,K003,mixed registry
+D02,1,R1:D-residual,10.48550/arxiv.1603.05027,10.1109/cvpr.2016.90,Confirmed different works,Round 1 independent evidence (first pass),ordinary_negative,scored,,,W003,W015,K003,mixed registry
+D03,1,R1:D-region,10.48550/arxiv.1504.08083,10.1109/tpami.2016.2577031,Confirmed different works,Round 1 independent evidence (first pass),ordinary_negative,scored,,,W016,W017,K014,mixed registry
+D04,1,R1:D-region,10.48550/arxiv.1506.01497,10.1109/iccv.2015.169,Confirmed different works,Round 1 independent evidence (first pass),ordinary_negative,scored,,,W017,W016,K014,mixed registry
+R2-A01,2,R2:R2-A01,10.5194/egusphere-2024-2894,10.5194/amt-18-5129-2025,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W050,W050,K038,Crossref only
+R2-A02,2,R2:R2-A02,10.5194/egusphere-2024-3882,10.5194/se-16-1153-2025,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W051,W051,K039,Crossref only
+R2-A03,2,R2:R2-A03,10.5194/essd-2022-386,10.5194/essd-15-3111-2023,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W052,W052,K040,Crossref only
+R2-A04,2,R2:R2-A04,10.20944/preprints202203.0261.v1,10.5455/jjee.204-1658671735,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W028,W028,K023,Crossref only
+R2-A05,2,R2:R2-A05,10.20944/preprints202502.0518.v1,10.5281/zenodo.14860717,Confirmed same work,Round 2 single reviewer,archival_retrospective,scored,,repository/chronology stratum,W031,W031,K026,mixed registry
+R2-A06,2,R2:R2-A06,10.20944/preprints202307.0074.v1,10.1002/dev.22434,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W001,W001,K001,Crossref only
+R2-A07,2,R2:R2-A07,10.21203/rs.3.rs-7034119/v1,10.1038/s41598-026-82411-y,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W008,W008,K008,Crossref only
+R2-A09,2,R2:R2-A09,10.21203/rs.3.rs-7963779/v1,10.3389/froh.2026.1994916,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W032,W032,K027,Crossref only
+R2-A10,2,R2:R2-A10,10.1101/686568,10.26508/lsa.201900488,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W012,W012,K012,Crossref only
+R2-A11,2,R2:R2-A11,10.31235/osf.io/7qhd8,10.1561/100.00020116,Confirmed same work,Round 2 single reviewer,archival_retrospective,scored,,repository/chronology stratum,W022,W022,K018,Crossref only
+P01,2,R2:P01,10.48550/arxiv.1906.11238,10.3847/2041-8213/ab0ec7,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W048,W048,K036,mixed registry
+P02,2,R2:P02,10.48550/arxiv.1906.11239,10.3847/2041-8213/ab0c96,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W047,W047,K036,mixed registry
+P03,2,R2:P03,10.48550/arxiv.1602.03837,10.1103/physrevlett.116.061102,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W013,W013,K013,mixed registry
+P04,2,R2:P04,10.48550/arxiv.1710.05832,10.1103/physrevlett.119.161101,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W014,W014,K013,mixed registry
+P05,2,R2:P05,10.48550/arxiv.1910.13461,10.18653/v1/2020.acl-main.703,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W023,W023,K019,mixed registry
+P07,2,R2:P07,10.48550/arxiv.1908.08345,10.18653/v1/d19-1387,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W024,W024,K019,mixed registry
+R2-S01,2,R2:RECOVERY,10.1101/2020.06.22.20137273,10.1056/nejmoa2021436,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W010,W010,K010,Crossref only
+R2-S02,2,R2:PSA,10.31234/osf.io/785qu,10.1177/2515245918797607,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W019,W019,K016,Crossref only
+R2-C01,2,R2:social-footprint,10.21203/rs.3.rs-1369858/v1,10.1007/s11367-022-02116-y,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W005,W005,K005,Crossref only
+R2-C02,2,R2:social-footprint,10.21203/rs.3.rs-1369858/v2,10.1007/s11367-022-02116-y,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W005,W005,K005,Crossref only
+R2-C03,2,R2:streetscape,10.21203/rs.3.rs-5109482/v1,10.1038/s41598-026-83843-2,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W009,W009,K009,Crossref only
+R2-C04,2,R2:streetscape,10.21203/rs.3.rs-5109482/v2,10.1038/s41598-026-83843-2,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W009,W009,K009,Crossref only
+R2-C05,2,R2:streetscape,10.21203/rs.3.rs-5109482/v3,10.1038/s41598-026-83843-2,Confirmed same work,Round 2 single reviewer,version_positive,scored,,,W009,W009,K009,Crossref only
+R2-N01,2,R2:EHT companion publications,10.48550/arxiv.1906.11238,10.3847/2041-8213/ab0c96,Confirmed different works,Round 2 single reviewer,ordinary_negative,scored,,,W048,W047,K036,mixed registry
+R2-N02,2,R2:LIGO distinct events,10.48550/arxiv.1602.03837,10.1103/physrevlett.119.161101,Confirmed different works,Round 2 single reviewer,ordinary_negative,scored,,,W013,W014,K013,mixed registry
+R2-N03,2,R2:NLP summarization,10.48550/arxiv.1910.13461,10.18653/v1/d19-1387,Confirmed different works,Round 2 single reviewer,ordinary_negative,scored,,,W023,W024,K019,mixed registry
+R2-N04,2,R2:Same-author kinesin articles,10.1101/686568,10.1371/journal.ppat.1008048,Confirmed different works,Round 2 single reviewer,ordinary_negative,scored,,,W012,W021,K012,Crossref only

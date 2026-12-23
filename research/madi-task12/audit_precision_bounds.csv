@@ -1,0 +1,10 @@
+scope,scenario,denominator,minimum_true,maximum_true,precision_lower,precision_upper
+all_142_replay_instances,strict_confirmed_false_only,142,0,139,0.0,0.9788732394366197
+all_142_replay_instances,conditional_six_external_support_true,142,6,139,0.04225352112676056,0.9788732394366197
+all_142_replay_instances,conditional_metadata_or_external_support_true,142,43,139,0.3028169014084507,0.9788732394366197
+retained_139_after_veto,strict_confirmed_false_only,139,0,139,0.0,1.0
+retained_139_after_veto,conditional_six_external_support_true,139,6,139,0.04316546762589928,1.0
+retained_139_after_veto,conditional_metadata_or_external_support_true,139,43,139,0.30935251798561153,1.0
+unique_endpoint_pairs,strict_confirmed_false_only,139,0,137,0.0,0.9856115107913669
+unique_endpoint_pairs,conditional_six_external_support_true,139,6,137,0.04316546762589928,0.9856115107913669
+unique_endpoint_pairs,conditional_metadata_or_external_support_true,139,43,137,0.30935251798561153,0.9856115107913669

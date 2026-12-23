@@ -1,0 +1,109 @@
+scope,method,cap,mean_delta,min_delta,max_delta,permutation_q025,permutation_q975,proportion_positive
+original,Revised VMARO,5,0.183,0,2,0,1,0.178
+original,Revised VMARO,10,0.82,0,3,0,2,0.625
+original,Revised VMARO,20,3.454,0,7,1,6,0.999
+original,Historical VMARO,5,0,0,0,0,0,0.0
+original,Historical VMARO,10,0,0,0,0,0,0.0
+original,Historical VMARO,20,0,0,0,0,0,0.0
+original,DOI only,5,0,0,0,0,0,0.0
+original,DOI only,10,0,0,0,0,0,0.0
+original,DOI only,20,0,0,0,0,0,0.0
+original,Title only,5,0,0,0,0,0,0.0
+original,Title only,10,0,0,0,0,0,0.0
+original,Title only,20,0,0,0,0,0,0.0
+original,DOI + title/author,5,0,0,0,0,0,0.0
+original,DOI + title/author,10,0,0,0,0,0,0.0
+original,DOI + title/author,20,0,0,0,0,0,0.0
+original,Raw intake,5,0,0,0,0,0,0.0
+original,Raw intake,10,0,0,0,0,0,0.0
+original,Raw intake,20,0,0,0,0,0,0.0
+expanded,Revised VMARO,5,0.136,0,2,0,1,0.129
+expanded,Revised VMARO,10,0.595,0,3,0,2,0.499
+expanded,Revised VMARO,20,2.497,0,7,0,5,0.965
+expanded,Historical VMARO,5,0,0,0,0,0,0.0
+expanded,Historical VMARO,10,0,0,0,0,0,0.0
+expanded,Historical VMARO,20,0,0,0,0,0,0.0
+expanded,DOI only,5,0,0,0,0,0,0.0
+expanded,DOI only,10,0,0,0,0,0,0.0
+expanded,DOI only,20,0,0,0,0,0,0.0
+expanded,Title only,5,0,0,0,0,0,0.0
+expanded,Title only,10,0,0,0,0,0,0.0
+expanded,Title only,20,0,0,0,0,0,0.0
+expanded,DOI + title/author,5,0,0,0,0,0,0.0
+expanded,DOI + title/author,10,0,0,0,0,0,0.0
+expanded,DOI + title/author,20,0,0,0,0,0,0.0
+expanded,Raw intake,5,0,0,0,0,0,0.0
+expanded,Raw intake,10,0,0,0,0,0,0.0
+expanded,Raw intake,20,0,0,0,0,0,0.0
+combined,Revised VMARO,5,0.073,0,1,0,1,0.073
+combined,Revised VMARO,10,0.342,0,3,0,2,0.302
+combined,Revised VMARO,20,1.418,0,5,0,4,0.813
+combined,Historical VMARO,5,0,0,0,0,0,0.0
+combined,Historical VMARO,10,0,0,0,0,0,0.0
+combined,Historical VMARO,20,0,0,0,0,0,0.0
+combined,DOI only,5,0,0,0,0,0,0.0
+combined,DOI only,10,0,0,0,0,0,0.0
+combined,DOI only,20,0,0,0,0,0,0.0
+combined,Title only,5,0,0,0,0,0,0.0
+combined,Title only,10,0,0,0,0,0,0.0
+combined,Title only,20,0,0,0,0,0,0.0
+combined,DOI + title/author,5,0,0,0,0,0,0.0
+combined,DOI + title/author,10,0,0,0,0,0,0.0
+combined,DOI + title/author,20,0,0,0,0,0,0.0
+combined,Raw intake,5,0,0,0,0,0,0.0
+combined,Raw intake,10,0,0,0,0,0,0.0
+combined,Raw intake,20,0,0,0,0,0,0.0
+2023.acl-long,Revised VMARO,5,0.376,0,2,0,2,0.348
+2023.acl-long,Revised VMARO,10,1.628,0,4,0,3,0.927
+2023.acl-long,Revised VMARO,20,0.951,0,4,0,2,0.709
+2023.acl-long,Historical VMARO,5,0,0,0,0,0,0.0
+2023.acl-long,Historical VMARO,10,0,0,0,0,0,0.0
+2023.acl-long,Historical VMARO,20,0,0,0,0,0,0.0
+2023.acl-long,DOI only,5,0,0,0,0,0,0.0
+2023.acl-long,DOI only,10,0,0,0,0,0,0.0
+2023.acl-long,DOI only,20,0,0,0,0,0,0.0
+2023.acl-long,Title only,5,0,0,0,0,0,0.0
+2023.acl-long,Title only,10,0,0,0,0,0,0.0
+2023.acl-long,Title only,20,0,0,0,0,0,0.0
+2023.acl-long,DOI + title/author,5,0,0,0,0,0,0.0
+2023.acl-long,DOI + title/author,10,0,0,0,0,0,0.0
+2023.acl-long,DOI + title/author,20,0,0,0,0,0,0.0
+2023.acl-long,Raw intake,5,0,0,0,0,0,0.0
+2023.acl-long,Raw intake,10,0,0,0,0,0,0.0
+2023.acl-long,Raw intake,20,0,0,0,0,0,0.0
+2024.emnlp-main,Revised VMARO,5,0.388,0,2,0,2,0.355
+2024.emnlp-main,Revised VMARO,10,1.514,0,4,0,3,0.892
+2024.emnlp-main,Revised VMARO,20,0,0,0,0,0,0.0
+2024.emnlp-main,Historical VMARO,5,0,0,0,0,0,0.0
+2024.emnlp-main,Historical VMARO,10,0,0,0,0,0,0.0
+2024.emnlp-main,Historical VMARO,20,0,0,0,0,0,0.0
+2024.emnlp-main,DOI only,5,0,0,0,0,0,0.0
+2024.emnlp-main,DOI only,10,0,0,0,0,0,0.0
+2024.emnlp-main,DOI only,20,0,0,0,0,0,0.0
+2024.emnlp-main,Title only,5,0,0,0,0,0,0.0
+2024.emnlp-main,Title only,10,0,0,0,0,0,0.0
+2024.emnlp-main,Title only,20,0,0,0,0,0,0.0
+2024.emnlp-main,DOI + title/author,5,0,0,0,0,0,0.0
+2024.emnlp-main,DOI + title/author,10,0,0,0,0,0,0.0
+2024.emnlp-main,DOI + title/author,20,0,0,0,0,0,0.0
+2024.emnlp-main,Raw intake,5,0,0,0,0,0,0.0
+2024.emnlp-main,Raw intake,10,0,0,0,0,0,0.0
+2024.emnlp-main,Raw intake,20,0,0,0,0,0,0.0
+2024.naacl-long,Revised VMARO,5,0.526,0,2,0,2,0.483
+2024.naacl-long,Revised VMARO,10,2.252,0,5,1,4,0.988
+2024.naacl-long,Revised VMARO,20,0,0,0,0,0,0.0
+2024.naacl-long,Historical VMARO,5,0,0,0,0,0,0.0
+2024.naacl-long,Historical VMARO,10,0,0,0,0,0,0.0
+2024.naacl-long,Historical VMARO,20,0,0,0,0,0,0.0
+2024.naacl-long,DOI only,5,0,0,0,0,0,0.0
+2024.naacl-long,DOI only,10,0,0,0,0,0,0.0
+2024.naacl-long,DOI only,20,0,0,0,0,0,0.0
+2024.naacl-long,Title only,5,0,0,0,0,0,0.0
+2024.naacl-long,Title only,10,0,0,0,0,0,0.0
+2024.naacl-long,Title only,20,0,0,0,0,0,0.0
+2024.naacl-long,DOI + title/author,5,0,0,0,0,0,0.0
+2024.naacl-long,DOI + title/author,10,0,0,0,0,0,0.0
+2024.naacl-long,DOI + title/author,20,0,0,0,0,0,0.0
+2024.naacl-long,Raw intake,5,0,0,0,0,0,0.0
+2024.naacl-long,Raw intake,10,0,0,0,0,0,0.0
+2024.naacl-long,Raw intake,20,0,0,0,0,0,0.0

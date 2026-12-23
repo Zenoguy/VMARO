@@ -1,0 +1,7 @@
+{
+  "python": "3.14.10 (main, Nov  4 2026, 18:21:50) [GCC 16.2.1 20260810]",
+  "platform": "Linux-7.3.4-zen2-1-zen-x86_64-with-glibc2.44",
+  "requests": "2.34.2",
+  "matplotlib": "3.11.2",
+  "reportlab": "5.1.0"
+}

@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "pair_metrics_rows": 84,
+  "pair_predictions_rows": 19540,
+  "group_assignments_rows": 566,
+  "cap_trials_rows": 216000,
+  "order_stability_replays": 12000,
+  "archived_baseline_checks": 12,
+  "revised_false_positives": 0,
+  "revised_order_pattern_counts": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "complete_scope_modes": [
+    "original",
+    "expanded",
+    "combined",
+    "2023.acl-long",
+    "2024.emnlp-main",
+    "2024.naacl-long"
+  ]
+}

@@ -15,4 +15,11 @@ The published result tables are derived research outputs. Crossref DOI indexes l
 
 Research scripts preserve the commands and assumptions used in the original local runs. Their referenced local cache paths and isolated checkout paths require the corresponding frozen inputs and environments. Paths in historical reports refer to that original execution workspace. Repository-relative links above identify the material in this branch. SHA-256 verifies this release independently of the original local checksum manifests.
 
-Round 2 remains a discovery queue. Its labels are preliminary and the expanded VMARO replay is pending author adjudication and approval.
+## Final evaluation (Paper 121)
+
+- [Final ACL/arXiv expansion and capped intake](acl-arxiv-task11/)
+- [Final Crossref paired relationship replay](crossref-final-v1/)
+- [Final MaDI label and precision-bound reconciliation](madi-task12/)
+- [Consolidated evaluation report](FINAL_EVALUATION_REPORT.md)
+
+These are the final completed analyses. Review and label provenance and limitations are documented in the reports. The final Crossref pair CSVs omit detailed reviewer rationale and evidence URL fields. Raw endpoint snapshots, original reviewer records, and benchmark data redistribution remain outside this curated release; the original reproduction packages require those inputs.

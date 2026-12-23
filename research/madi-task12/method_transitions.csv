@@ -1,0 +1,7 @@
+scope,before,after,removed_labelled_positive,removed_labelled_negative,removed_unlabelled,added_labelled_positive,added_labelled_negative,added_unlabelled
+crossref,current,hard-veto,0,0,0,385,0,73
+crossref,hard-veto,affirmative,39,0,15,6,0,3
+crossref,affirmative,part,0,0,1,0,0,0
+open_alex,current,hard-veto,0,0,0,348,0,90
+open_alex,hard-veto,affirmative,26,0,12,3,0,3
+open_alex,affirmative,part,0,0,2,0,0,0

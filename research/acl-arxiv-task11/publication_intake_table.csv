@@ -1,0 +1,10 @@
+cohort,cap,mean_missing,mean_distinct_dois,mean_gain,runs_redundant_missing,runs_redundant_distinct,permutation_q025,permutation_q975
+Original (NAACL 2025),5,4.991,4.808,0.183,9,186,0,1
+Original (NAACL 2025),10,9.957,9.137,0.82,43,651,0,2
+Original (NAACL 2025),20,19.753,16.299,3.454,247,999,1,6
+Expanded,5,4.997,4.861,0.136,3,132,0,1
+Expanded,10,9.983,9.388,0.595,17,509,0,2
+Expanded,20,19.865,17.368,2.497,135,971,0,5
+Combined,5,4.998,4.925,0.073,2,75,0,1
+Combined,10,9.982,9.64,0.342,18,316,0,2
+Combined,20,19.914,18.496,1.418,85,830,0,4

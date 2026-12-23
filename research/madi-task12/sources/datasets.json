@@ -1,0 +1,193 @@
+{
+  "cora/cora.csv": {
+    "bytes": 246741,
+    "sha256": "587c8ce5a1d4c2b4c6db1185f5eed7cda89ce0750edf217f2345c9ac6fb056a1",
+    "git_blob_sha1": "e33eb56a7b95b53f45682f589e497017ff7f12bf"
+  },
+  "cora/cora_gt.csv": {
+    "bytes": 139714,
+    "sha256": "a51bfcd6c2a7cc829177bc38e466516e195def5996c50b81b83b3e0080bbc453",
+    "git_blob_sha1": "d807816192764cf72316f35aa386291a9eeacb5d"
+  },
+  "acl_arxiv.csv": {
+    "bytes": 13078,
+    "sha256": "01debb276bd571ccb3f74cc4bac949bff8f3233051f1d55b2e6f88c91f845f21",
+    "git_blob_sha1": null
+  },
+  "cora_split": {
+    "seed": 42,
+    "work_id_rule": "minimum entity ID within the gold connected component",
+    "partitions": {
+      "development": {
+        "records": 783,
+        "works": 56,
+        "positives": 11572
+      },
+      "evaluation": {
+        "records": 512,
+        "works": 56,
+        "positives": 5612
+      }
+    }
+  },
+  "acl_inclusion": {
+    "records": 50,
+    "works": 26,
+    "sources": {
+      "ACL Anthology": 26,
+      "arXiv": 24
+    },
+    "source_notes": {
+      "Verified counterpart in arXiv": 24,
+      "NAACL 2025 Main Conference": 2,
+      "": 9,
+      "NAACL2025 Main": 1,
+      "NAACL2025": 1,
+      "work in progress": 1,
+      "No arXiv counterpart verified": 2,
+      "NAACL 2025": 1,
+      "to appear in NAACL 2025": 1,
+      "Accepted at NAACL 2025 (Main Conference)": 1,
+      "Accepted to NAACL 2025": 1,
+      "Accepted at NAACL 2025": 2,
+      "Accepted at NAACL 2025(main)": 1,
+      "NAACL2025 main": 1,
+      "NAACL 2025 Main Conference (Long paper)": 1,
+      "Accepted for publication at NAACL 2025": 1
+    },
+    "positive_works": 24
+  },
+  "crossref": {
+    "hashes": {
+      "endpoints_completed_utc.txt": "916549c8e6841ffb00291ad888cdb1755edb608db43bfa0bf9cb3be0be91d76d",
+      "nature-other-preprint.json": "bc45040a446f81eaf1c083f04f5af110737b0974235c810b8175952f08eb6a6e",
+      "preprint.json": "87f056295090805898e0cff0c547271d394bca38a04b77e0798545bd193fff20",
+      "publication.json": "c8e37d1b2d5815e3bba4a8a5b66d35f9140dd507d799faa750355a9193cb7970",
+      "relation_scan.json": "532be79140c3d50aa549b09d5a222d86f7b67fb0e3cb3a3554885574692bf835",
+      "retrieved_utc.txt": "9906dad7f403f29dfaac26bcdada2f3c7369c8518f13154f2132df77a711b954",
+      "selected.json": "87a8ddf61107f2369e699e2c0d246e32037299dfdf0798a3516fae9caa144567",
+      "target-0.json": "1b4da4f16e03234841cf1da5b48db65801215adf32bf478bd45486a407a62d4d",
+      "target-1.json": "3228c013c7c9493d60b46e1e223e14d26500cea2086ae1ccd708a36fac93accf",
+      "target-2.json": "47105c5a7184eea58bca0d9f6686b04684e1d9564ceb54afb74cd223aacd2db6",
+      "target-3.json": "118a970a9f989157959b3a0f15751194b506282cbab32e62df5599396ad70003",
+      "target-4.json": "e725f610da9844f6ef8f5dea8d6bfb77925daa9ed28389618e3d33270ee4b94c",
+      "target-5.json": "75f1fd85c0bca795bd08db9435743d9d6bd17f50d1e0c3f677e7a6638a77a224",
+      "target-6.json": "cb3ecacaaa6d4c152fa993058e1fc4e9483bca42dbab5bc90716f5fe14be0f43",
+      "target-7.json": "c524e6a4070c6b7f6dbca356f2767a4a13d2cc75ff8a33bd5244af4eb8d29df3",
+      "target-8.json": "8301fc038f88205bdd430fa3ab62d63f8911557d29a4f810d903dc0f142b2545",
+      "target-9.json": "610e5d3b20f48e4af8b850017406ac8c9d2e4ffa78ef3b8ad934f12baec8bdf7",
+      "targets.txt": "a82cbca737f7bf464ba39cb6fcccdcd43da18c5b474eb00604d150fab604a193"
+    },
+    "selection": {
+      "isolated": [
+        [
+          "10.1101/2022.06.16.496338",
+          "10.1093/g3journal/jkad022"
+        ],
+        [
+          "10.1101/2023.02.13.528375",
+          "10.1002/ecm.1592"
+        ],
+        [
+          "10.1101/2024.03.05.583623",
+          "10.1038/s41586-025-08740-6"
+        ],
+        [
+          "10.1101/2024.03.14.24304284",
+          "10.1093/jbmr/zjaf010"
+        ],
+        [
+          "10.1101/2024.10.07.24315038",
+          "10.3389/fimmu.2025.1508786"
+        ]
+      ],
+      "multiple_targets": [
+        "10.1158/0008-5472.can-14-2896",
+        "10.1158/1078-0432.ccr-13-2863",
+        "10.1158/1078-0432.ccr-14-0113",
+        "10.1158/1078-0432.ccr-17-0668",
+        "10.1158/2767-9764.crc-23-0013"
+      ]
+    },
+    "timestamps": {
+      "endpoints_completed_utc.txt": "2026-11-17T16:51:41Z",
+      "retrieved_utc.txt": "2026-11-17T16:48:36Z"
+    },
+    "explicit_anchor_pair": [
+      "10.1101/2020.05.21.109546",
+      "10.1038/s41467-020-17892-0"
+    ],
+    "nature_overlap": "One of the six selected positives and the Nature three-record competing-deposit case share the same publication."
+  },
+  "madi": {
+    "revision": "062058d09c8abd97026e6d4e9908b433753f58d3",
+    "status": "verified pinned bytes, labels and endpoints",
+    "expected_git_blobs": {
+      "data/dblp.jsonl": "d7ab77285a1c4bef7fa5bf1033795c77d8b45165",
+      "data/crossref.jsonl": "cb30018ecd1614e60e86127e1589c3ca16fedf33",
+      "data/open_alex.jsonl": "d61e1cc51a426d172c17e07f77bb123df1fd855f",
+      "entitymatching/dblp_crossref_test.csv": "c1527e35f1484ef4dcf2a9bee2fcf60dc9c50c97",
+      "entitymatching/dblp_openalex_test.csv": "4ad2e44f9005ac871513652757798e25d746db95"
+    },
+    "files": {
+      "dblp.jsonl": {
+        "bytes": 21609304,
+        "sha256": "644a2c3ee63787e9745127c40c16dc6d903296dadd19760db9ece86aa10ebdf6",
+        "git_blob_sha1": "d7ab77285a1c4bef7fa5bf1033795c77d8b45165",
+        "records": 60591
+      },
+      "crossref.jsonl": {
+        "bytes": 53275285,
+        "sha256": "5cf23872c9e62fac835312aa969291f1897186cfed764fc2fc401d4aeb333530",
+        "git_blob_sha1": "cb30018ecd1614e60e86127e1589c3ca16fedf33",
+        "records": 60749
+      },
+      "open_alex.jsonl": {
+        "bytes": 27679550,
+        "sha256": "1c3941b2af896eb45c0671d779333849bd3035dc749bdd23a9a381a4c23e7ed9",
+        "git_blob_sha1": "d61e1cc51a426d172c17e07f77bb123df1fd855f",
+        "records": 60719
+      },
+      "dblp_crossref_test.csv": {
+        "bytes": 193341,
+        "sha256": "193370bae19b96929fbc69ebed6c06f38d0bc88bc26134ef3edbb03754f1549b",
+        "git_blob_sha1": "c1527e35f1484ef4dcf2a9bee2fcf60dc9c50c97",
+        "header": [
+          "id_dblp",
+          "id_crossref",
+          "label"
+        ],
+        "rows": 6666,
+        "label_counts": {
+          "0": 5000,
+          "1": 1666
+        },
+        "missing_endpoints": 0,
+        "duplicate_pairs": 0
+      },
+      "dblp_openalex_test.csv": {
+        "bytes": 200007,
+        "sha256": "c505718e9e0601c75ba11f0524461b0ad0f8c142ede5e87b88c89c8ba8a812ec",
+        "git_blob_sha1": "4ad2e44f9005ac871513652757798e25d746db95",
+        "header": [
+          "id_dblp",
+          "id_openalex",
+          "label"
+        ],
+        "rows": 6666,
+        "label_counts": {
+          "0": 5000,
+          "1": 1666
+        },
+        "missing_endpoints": 0,
+        "duplicate_pairs": 0
+      }
+    }
+  },
+  "investigator_zip": {
+    "path": "/home/zenoguy/.codex/visualizations/2026/11/17/01a1e943-7554-79d1-9506-e7f7b9dccd4c/vmaro-independent-replay-evidence.zip",
+    "sha256": "2606d1ca022b4c7202b43021ee7ee5219100b31cfe2214c6eb9431b18882a671"
+  },
+  "crossref_ablation_script": "a128fa27655092eda871102618a7dfe764567e951db9fd0cab89f094f26a5c88",
+  "madi_frozen_audit": "4fd4143c0bc70ba2bece0461db3cd9f0b9f3b58ba47bb9acff2c5dc3822abb5a"
+}

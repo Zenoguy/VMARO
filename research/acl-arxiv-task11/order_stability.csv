@@ -1,0 +1,13 @@
+scope,mode,distinct_patterns,pair_counts,most_frequent
+original,venue_doi_only,1,23,1000
+original,both_dois,1,0,1000
+expanded,venue_doi_only,1,24,1000
+expanded,both_dois,1,0,1000
+combined,venue_doi_only,1,47,1000
+combined,both_dois,1,0,1000
+2023.acl-long,venue_doi_only,1,11,1000
+2023.acl-long,both_dois,1,0,1000
+2024.emnlp-main,venue_doi_only,1,7,1000
+2024.emnlp-main,both_dois,1,0,1000
+2024.naacl-long,venue_doi_only,1,6,1000
+2024.naacl-long,both_dois,1,0,1000
